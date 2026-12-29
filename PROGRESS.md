@@ -24,6 +24,10 @@
 - The prototype and documentation are saved in local Git commit `1047590`. No remote push was made. The commit uses a local automation identity.
 - A multi-file trial revealed repeated invalid edits from the small model. The updated adapter checks Python syntax, supplies file contents before edits, and favors complete writes for small files. Runs from before this change remain available for comparison.
 - Queued instruction-discovery comparisons, token-budget experiments, and a repeat of the multi-file fixture with the revised adapter. These run sequentially against the single local server.
+- The first tool-discovery batch was stopped after 12 conditions because the model repeatedly ignored the required instruction read. The partial report is marked aborted. An explicit first-action prompt is being tested in a later pilot.
+- Added an offline HTML evidence viewer. Local commits `a2223ea` and `85f648d` preserve the viewer and adapter revisions. The unit suite passed 39 tests.
+- The 12,000-token policy run completed with 3/4 baseline and 2/4 candidate passes. Its reducer retained the threshold wording change for one low-stock failure. A 2,500-token run stopped both agents before finish despite passing code checks.
+- The final queued checks compare repository context modes, test the explicit instruction-read prompt, and attempt to reproduce and independently validate the reduced instruction change.
 
 ## Current checks
 

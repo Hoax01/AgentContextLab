@@ -20,6 +20,9 @@ The experiments used the Qwen 1.5B GGUF at `E:\SteamCloudSmokeTest\qwen.gguf` an
 | `experiments/20261230-040141-d5a72850` | Identical verification instructions, one task, three seeds | Both conditions passed all three pairs. This is a small no-change control. |
 | `experiments/20261230-040246-7754a2e5` | Policy changes, three tasks, three seeds | Baseline passed 4/9, candidate 0/9. Four pairs were regression candidates and five failed in both conditions. The candidate intentionally changed the policy while grading retained the baseline specification. |
 | `repo-experiments/20261230-041210-16537198` | Trusted stock repository smoke test | Both runs reached the step limit. The model produced invalid edits and repeated actions. The next adapter revision validates Python syntax and requires reading a file before editing. |
+| `experiments/20261230-042224-633085a7` | Tool-based instruction discovery, partial run | Stopped after 12 conditions. The model repeatedly read source and documentation without reading `AGENTS.md`. The prompt now explicitly names the required first action. The incomplete run is excluded from full-suite comparisons. |
+| `experiments/20261230-043445-b573ceda` | Policy tasks, 12,000-token cap | Baseline passed 3/4 and candidate 2/4. The low-stock task produced one regression candidate. A bounded line reducer retained only the threshold wording change in one probe. Independent confirmation remains necessary. |
+| `experiments/20261230-043908-58ecaf53` | Policy task, 2,500-token cap | Both runs reached the token budget before finishing. Their final code passed the fixed behavior checks, showing why the completion state is reported separately. |
 
 These experiments are synthetic. The documentation contract was a poor discriminator with this model. The verification candidate explicitly discouraged checks, yet the agent ran them successfully in all eight candidate trials. Neither result establishes a real-world regression.
 
