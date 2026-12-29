@@ -36,6 +36,8 @@ Resume an interrupted bundled run with `python -B -m agentlab.experiment --resum
 
 For an offline, expandable HTML view of a report, run `python -B report_view.py PATH_TO_REPORT_JSON`. It creates `view.html` next to the report.
 
+The `evidence/` directory includes a reviewed example pair from the synthetic ReceiptKit fixture. Use `export_evidence.py` to prepare another pair for review. Inspect exports for sensitive information before sharing.
+
 ## Trusted repository adapter
 
 For a local repository with trusted checks, create a manifest like `examples/stock_demo/manifest.json`. Its `repo_root` is relative to the manifest directory. List the files to copy, writable paths, baseline and candidate instruction files, and task-specific public and grading commands. Commands are argument arrays and support `{python}`, `{manifest}` and `{workspace}` substitutions. The grading command should exercise hidden cases and any required behavior checks.

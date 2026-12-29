@@ -23,6 +23,9 @@ The experiments used the Qwen 1.5B GGUF at `E:\SteamCloudSmokeTest\qwen.gguf` an
 | `experiments/20261230-042224-633085a7` | Tool-based instruction discovery, partial run | Stopped after 12 conditions. The model repeatedly read source and documentation without reading `AGENTS.md`. The prompt now explicitly names the required first action. The incomplete run is excluded from full-suite comparisons. |
 | `experiments/20261230-043445-b573ceda` | Policy tasks, 12,000-token cap | Baseline passed 3/4 and candidate 2/4. The low-stock task produced one regression candidate. A bounded line reducer retained only the threshold wording change in one probe. Independent confirmation remains necessary. |
 | `experiments/20261230-043908-58ecaf53` | Policy task, 2,500-token cap | Both runs reached the token budget before finishing. Their final code passed the fixed behavior checks, showing why the completion state is reported separately. |
+| `repo-experiments/20261230-043939-a8f8ad4e` | ReceiptKit, on-demand context | Both conditions failed all four runs. One trace wrote the original file unchanged. |
+| `repo-experiments/20261230-044109-0750073e` | ReceiptKit, preloaded context | Quantity passed 2/2 baseline and 0/2 candidate. Duplicate-SKU handling failed in both conditions. The quantity policy changed deliberately. A portable example pair is in `evidence/`. |
+| `experiments/20261230-044252-41b03177` | Explicit instruction-read pilot | One of two candidate runs passed and no baseline runs passed. Several runs exhausted the step limit. This small pilot cannot establish an improvement. |
 
 These experiments are synthetic. The documentation contract was a poor discriminator with this model. The verification candidate explicitly discouraged checks, yet the agent ran them successfully in all eight candidate trials. Neither result establishes a real-world regression.
 

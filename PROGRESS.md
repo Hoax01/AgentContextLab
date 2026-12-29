@@ -28,6 +28,9 @@
 - Added an offline HTML evidence viewer. Local commits `a2223ea` and `85f648d` preserve the viewer and adapter revisions. The unit suite passed 39 tests.
 - The 12,000-token policy run completed with 3/4 baseline and 2/4 candidate passes. Its reducer retained the threshold wording change for one low-stock failure. A 2,500-token run stopped both agents before finish despite passing code checks.
 - The final queued checks compare repository context modes, test the explicit instruction-read prompt, and attempt to reproduce and independently validate the reduced instruction change.
+- The ReceiptKit on-demand run failed all eight conditions. Preloading yielded two baseline quantity passes and two candidate failures; the duplicate task failed in both conditions. A reviewed example pair is saved under `evidence/`.
+- The explicit instruction-read pilot completed with one candidate pass in two pairs. Tool use remains unreliable on this small model.
+- Added an evidence exporter. The latest unit suite passed 41 tests. A repository-level instruction reduction is queued after the bundled reproduction checks.
 
 ## Current checks
 
