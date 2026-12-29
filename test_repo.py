@@ -65,6 +65,14 @@ class RepoTests(unittest.TestCase):
                                     self.task, "Instructions", 42, 5, 0.2)
         self.assertTrue(result["pass"])
 
+    def test_preload_supplies_file_contents(self):
+        with patch.object(repo, "call_model", return_value=('{"action":"finish"}', {})) as model:
+            repo.run_trial("unused", self.root / "preload", self.base, self.source, self.data,
+                           self.task, "Instructions", 42, 2, 0.2, context_mode="preload")
+        user_message = model.call_args.args[1][1]["content"]
+        self.assertIn("Current repository files", user_message)
+        self.assertIn("def remaining_days", user_message)
+
     def test_reduction(self):
         kept, attempts = repro.shrink(["a", "b", "c", "d"], lambda xs: "c" in xs, 20)
         self.assertEqual(kept, ["c"])

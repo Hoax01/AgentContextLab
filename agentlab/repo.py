@@ -173,15 +173,22 @@ def action(workspace, data, task, base, item):
     return {"written": name}
 
 
-def run_trial(url, out, base, repo, data, task, instructions, seed, steps, temperature, scoped=None, token_budget=None):
+def run_trial(url, out, base, repo, data, task, instructions, seed, steps, temperature, scoped=None,
+              token_budget=None, context_mode="on-demand"):
     out.mkdir(parents=True, exist_ok=False)
     workspace = out / "workspace"
     hashes = materialize(workspace, base, repo, data, instructions, scoped)
+    context = ""
+    if context_mode == "preload":
+        contents = {name: inside(workspace, name).read_text(encoding="utf-8") for name in data["files"]}
+        context = "\nCurrent repository files:\n" + json.dumps(contents)
+        if len(context) > 60000:
+            raise ValueError("Preloaded context exceeds 60000 characters")
     messages = [{"role": "system", "content": PROMPT + "\nReadable paths: " +
                  json.dumps([*data["files"], *data["writable"], *sorted(scoped or {}), "AGENTS.md"]) + "\nWritable paths: " +
                  json.dumps(data["writable"]) + "\nRepository instructions\n" + instructions},
-                {"role": "user", "content": task["request"]}]
-    trace, stop, seen_scopes, seen_files, used = [], "step_limit", set(), set(), 0
+                {"role": "user", "content": task["request"] + context}]
+    trace, stop, seen_scopes, seen_files, used = [], "step_limit", set(), set(data["files"] if context else ()), 0
     for step in range(steps):
         try:
             raw, usage = budget.call(url, messages, seed + step, temperature, used, token_budget, call_model)
@@ -244,6 +251,7 @@ def main():
     parser.add_argument("--steps", type=int, default=8)
     parser.add_argument("--temperature", type=float, default=0.2)
     parser.add_argument("--token-budget", type=int)
+    parser.add_argument("--context-mode", choices=("on-demand", "preload"), default="on-demand")
     args = parser.parse_args()
     if not args.trust_repo:
         parser.error("Checks execute generated code. Use --trust-repo only for trusted repositories and commands.")
@@ -263,7 +271,7 @@ def main():
               "harness_sha256": harness_fingerprint(), "model_info": model_info(args.url),
               "config": {"url": args.url, "trials": args.trials, "seed": args.seed,
                          "steps": args.steps, "temperature": args.temperature,
-                         "token_budget": args.token_budget}, "rows": [], "summary": {}}
+                         "token_budget": args.token_budget, "context_mode": args.context_mode}, "rows": [], "summary": {}}
     write_json(out / "report.json", report)
     for trial in range(args.trials):
         for task in data["tasks"]:
@@ -272,7 +280,8 @@ def main():
             for condition in order:
                 dest = out / f"{task['id']}-{trial}-{condition}"
                 result = run_trial(args.url, dest, base, repo, data, task, instructions[condition],
-                                   args.seed + trial, args.steps, args.temperature, scoped[condition], args.token_budget)
+                                   args.seed + trial, args.steps, args.temperature, scoped[condition], args.token_budget,
+                                   args.context_mode)
                 report["rows"].append({"task": task["id"], "trial": trial, "condition": condition,
                                        "pass": result["pass"], "stop": result["stop"],
                                        "trace": str(dest.relative_to(out) / "trace.json")})

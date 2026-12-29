@@ -69,7 +69,8 @@ def main():
             else:
                 instructions = text
         result = repo.run_trial(config["url"], root, base, source, data, task, instructions,
-                                seed, config["steps"], config["temperature"], scopes, config.get("token_budget"))
+                                seed, config["steps"], config["temperature"], scopes, config.get("token_budget"),
+                                config.get("context_mode", "on-demand"))
         return result, root / "workspace"
 
     baseline, _ = run("baseline")

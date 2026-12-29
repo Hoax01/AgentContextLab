@@ -102,7 +102,8 @@ def run_agent(url, workspace, task, seed, max_steps=8, temperature=0.2, context_
             for name in READABLE if name != "AGENTS.md"
         })
     system = (SYSTEM + instructions if instruction_mode == "system" else
-              SYSTEM.replace("Repository instructions follow.", "Read AGENTS.md before acting.") )
+              SYSTEM.replace("Repository instructions follow.",
+                             'Your first action must be {"action":"read","path":"AGENTS.md"}.'))
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": "Task: " + task["request"] +
@@ -129,7 +130,8 @@ def run_agent(url, workspace, task, seed, max_steps=8, temperature=0.2, context_
             action = json.loads(raw)
             if not instructions_seen and not (isinstance(action, dict) and action.get("action") == "read"
                                                and action.get("path") == "AGENTS.md"):
-                result = {"error": "Read AGENTS.md before acting"}
+                result = {"error": "Read AGENTS.md before acting",
+                          "next_action": {"action": "read", "path": "AGENTS.md"}}
             else:
                 result = handle_action(workspace, task, action)
                 if isinstance(action, dict) and action.get("action") == "read" and action.get("path") == "AGENTS.md":

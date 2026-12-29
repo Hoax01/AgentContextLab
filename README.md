@@ -48,6 +48,8 @@ The adapter executes configured commands against model-edited code. Use it only 
 
 For nested instructions, see `examples/stock_demo/manifest-scoped.json`. Its `scoped_instructions` maps each nested `AGENTS.md` path to baseline and candidate files. The adapter delivers applicable scoped instructions before the first access to a file in that directory. This adds a tool turn, which counts against the step budget.
 
+The repository adapter also accepts `--context-mode preload` for small repositories. It supplies the listed files in the initial context. The default `on-demand` mode supplies file contents through tool actions.
+
 ## Reduction
 
 `--reduction-budget 4` on the bundled experiment tries removing groups of changed instruction lines for eligible regressions. Each probe reruns the candidate and checks the original failure signature. This is tentative single-seed evidence.
