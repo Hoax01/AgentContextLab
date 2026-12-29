@@ -37,6 +37,14 @@ def model_info(url):
         return {"unavailable": True}
 
 
+def model_identity(info):
+    """Ignore llama.cpp's per-request model-list creation timestamp."""
+    if info.get("unavailable"):
+        raise ValueError("Model metadata is unavailable")
+    return {**info, "data": [{k: v for k, v in item.items() if k != "created"}
+                             for item in info.get("data", [])]}
+
+
 def trial_run(url, out, task, instructions, seed, steps, temperature, context_mode="preload", overrides=None,
               instruction_mode="system", token_budget=None):
     out.mkdir(parents=True, exist_ok=False)
@@ -101,7 +109,7 @@ def run(args):
         if report.get("harness_sha256") != harness_fingerprint():
             raise ValueError("Harness changed since the checkpoint; start a new experiment")
         args = SimpleNamespace(**report["config"])
-        if model_info(args.url) != report["model_info"]:
+        if model_identity(model_info(args.url)) != model_identity(report["model_info"]):
             raise ValueError("Model endpoint metadata changed; start a new experiment")
         tasks, conditions = report["tasks"], report["instructions"]
     else:

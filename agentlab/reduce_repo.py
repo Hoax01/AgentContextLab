@@ -5,7 +5,7 @@ from pathlib import Path
 import uuid
 
 from . import repo
-from .experiment import harness_fingerprint, model_info, write_json
+from .experiment import harness_fingerprint, model_info, model_identity, write_json
 from reduce import minimize
 
 
@@ -39,7 +39,7 @@ def main():
     if report.get("input_sha256") != repo.input_fingerprint(data, base, source):
         parser.error("Repository inputs or local check scripts changed")
     config = report["config"]
-    if report["model_info"] != model_info(config["url"]):
+    if model_identity(report["model_info"]) != model_identity(model_info(config["url"])):
         parser.error("Model endpoint metadata changed")
     pair = next((p for p in report["summary"]["pairs"] if p["task"] == args.task and p["trial"] == args.trial), None)
     if not pair or pair["outcome"] != "regression":

@@ -247,6 +247,7 @@ def main():
     parser.add_argument("--url", default="http://127.0.0.1:19003")
     parser.add_argument("--output", type=Path, default=ROOT / "repo-experiments")
     parser.add_argument("--trials", type=int, default=1)
+    parser.add_argument("--task", action="append", help="Select a task ID; repeat to select more")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--steps", type=int, default=8)
     parser.add_argument("--temperature", type=float, default=0.2)
@@ -260,6 +261,9 @@ def main():
     if args.token_budget is not None and args.token_budget < 1:
         parser.error("Token budget must be positive")
     data, base, repo = load_manifest(args.manifest)
+    tasks = [t for t in data["tasks"] if not args.task or t["id"] in args.task]
+    if args.task and set(args.task) - {t["id"] for t in tasks}:
+        parser.error("Unknown task ID")
     instructions = {k: inside(base, data[k]).read_text(encoding="utf-8-sig") for k in ("baseline", "candidate")}
     scoped = {condition: {name: inside(base, variants[condition]).read_text(encoding="utf-8-sig")
                           for name, variants in data.get("scoped_instructions", {}).items()}
@@ -274,7 +278,7 @@ def main():
                          "token_budget": args.token_budget, "context_mode": args.context_mode}, "rows": [], "summary": {}}
     write_json(out / "report.json", report)
     for trial in range(args.trials):
-        for task in data["tasks"]:
+        for task in tasks:
             order = ["baseline", "candidate"]
             random.Random(args.seed + trial + sum(map(ord, task["id"]))).shuffle(order)
             for condition in order:

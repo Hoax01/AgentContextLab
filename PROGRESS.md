@@ -31,6 +31,8 @@
 - The ReceiptKit on-demand run failed all eight conditions. Preloading yielded two baseline quantity passes and two candidate failures; the duplicate task failed in both conditions. A reviewed example pair is saved under `evidence/`.
 - The explicit instruction-read pilot completed with one candidate pass in two pairs. Tool use remains unreliable on this small model.
 - Added an evidence exporter. The latest unit suite passed 41 tests. A repository-level instruction reduction is queued after the bundled reproduction checks.
+- The bundled low-stock failure reproduced at its original seed. Neither attempted fixture reduction reproduced the same signature. The reduced instruction change produced two more paired regressions on new seeds.
+- The repository reducer initially rejected the model metadata because llama.cpp changes its creation timestamp on each request. The identity comparison now ignores that timestamp while retaining model metadata checks. A fresh paired run and reducer are underway. The unit suite passed 42 tests.
 
 ## Current checks
 

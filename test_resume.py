@@ -9,6 +9,15 @@ from agentlab import experiment
 
 
 class ResumeTests(unittest.TestCase):
+    def test_model_identity_ignores_only_creation_timestamp(self):
+        a = {"data": [{"id": "model", "created": 1, "meta": {"n_params": 10}}]}
+        b = {"data": [{"id": "model", "created": 2, "meta": {"n_params": 10}}]}
+        c = {"data": [{"id": "model", "created": 2, "meta": {"n_params": 11}}]}
+        self.assertEqual(experiment.model_identity(a), experiment.model_identity(b))
+        self.assertNotEqual(experiment.model_identity(a), experiment.model_identity(c))
+        with self.assertRaises(ValueError):
+            experiment.model_identity({"unavailable": True})
+
     def test_resume_skips_completed_conditions(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(experiment, "model_info", return_value={"id": "test"}):
             args = SimpleNamespace(resume=None, suite="verification", task=["remaining_days"], baseline=None,
