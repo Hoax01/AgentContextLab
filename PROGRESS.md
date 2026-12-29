@@ -33,6 +33,13 @@
 - Added an evidence exporter. The latest unit suite passed 41 tests. A repository-level instruction reduction is queued after the bundled reproduction checks.
 - The bundled low-stock failure reproduced at its original seed. Neither attempted fixture reduction reproduced the same signature. The reduced instruction change produced two more paired regressions on new seeds.
 - The repository reducer initially rejected the model metadata because llama.cpp changes its creation timestamp on each request. The identity comparison now ignores that timestamp while retaining model metadata checks. A fresh paired run and reducer are underway. The unit suite passed 42 tests.
+- The fresh ReceiptKit quantity run passed 2/2 baseline and 0/2 candidate. The repository reducer reconfirmed the original pair, then retained only an unrelated merge-rule change in a single-seed probe. A new three-seed test is checking that finding independently.
+- Held-out seeds did not confirm that attribution. Baseline passed 0/3 and the reduced candidate passed 2/3. The reducer now offers multi-seed confirmation, with a unit test. A fresh run is testing this option.
+- The two-seed reducer reconfirmed the original pair at seeds 240 and 1240 and retained the negative-quantity rule change. On held-out seeds, baseline passed 1/3 and the reduced candidate passed 0/3. Two pairs failed in both conditions, so generalization remains unproven.
+
+## End-of-session status
+
+The local prototype, documentation, example evidence and tests are committed in the local repository. The experiments demonstrate the workflow on synthetic fixtures. They do not establish a production regression detector or a novel research result. See `EXPERIMENTS.md` and `RELATED_WORK.md` for the evidence and overlap.
 
 ## Current checks
 

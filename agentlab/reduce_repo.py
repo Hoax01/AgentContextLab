@@ -25,10 +25,12 @@ def main():
     parser.add_argument("--trial", type=int, default=0)
     parser.add_argument("--scope", help="Nested AGENTS.md path to reduce; default is root")
     parser.add_argument("--budget", type=int, default=4)
+    parser.add_argument("--confirmations", type=int, default=1,
+                        help="Number of seeds required to reproduce each candidate")
     parser.add_argument("--trust-repo", action="store_true")
     args = parser.parse_args()
-    if not args.trust_repo or args.budget < 0:
-        parser.error("Trusted repository execution and a nonnegative budget are required")
+    if not args.trust_repo or args.budget < 0 or args.confirmations < 1:
+        parser.error("Trusted repository execution, a nonnegative budget and positive confirmations are required")
     report_path = args.report.resolve()
     report = json.loads(report_path.read_text(encoding="utf-8"))
     data, base, source = repo.load_manifest(args.manifest)
@@ -59,7 +61,7 @@ def main():
     probes = []
     seed = config["seed"] + args.trial
 
-    def run(condition, text=None):
+    def run(condition, text=None, offset=0):
         root = out / f"probe-{len(probes)}-{condition}"
         instructions = report["instructions"][condition]
         scopes = dict(scoped[condition])
@@ -69,34 +71,39 @@ def main():
             else:
                 instructions = text
         result = repo.run_trial(config["url"], root, base, source, data, task, instructions,
-                                seed, config["steps"], config["temperature"], scopes, config.get("token_budget"),
+                                seed + 1000 * offset, config["steps"], config["temperature"], scopes, config.get("token_budget"),
                                 config.get("context_mode", "on-demand"))
         return result, root / "workspace"
 
-    baseline, _ = run("baseline")
-    probes.append({"kind": "baseline", "pass": baseline["pass"]})
-    candidate, workspace = run("candidate")
-    confirmed = baseline["pass"] and not candidate["pass"] and failure_signature(candidate, workspace) == expected
-    probes.append({"kind": "candidate", "reproduced": confirmed})
-    write_json(out / "probes.json", probes)
-    if not confirmed:
-        print("Original pair did not reproduce:", out)
-        return
+    for offset in range(args.confirmations):
+        baseline, _ = run("baseline", offset=offset)
+        probes.append({"kind": "baseline", "seed": seed + 1000 * offset, "pass": baseline["pass"]})
+        candidate, workspace = run("candidate", offset=offset)
+        confirmed = baseline["pass"] and not candidate["pass"] and failure_signature(candidate, workspace) == expected
+        probes.append({"kind": "candidate", "seed": seed + 1000 * offset, "reproduced": confirmed})
+        write_json(out / "probes.json", probes)
+        if not confirmed:
+            print("Original pair did not reproduce across requested seeds:", out)
+            return
     before = scoped["baseline"][scope] if scope else report["instructions"]["baseline"]
     after = scoped["candidate"][scope] if scope else report["instructions"]["candidate"]
 
     def fails(text):
-        result, path = run("candidate", text)
-        ok = not result["pass"] and failure_signature(result, path) == expected
-        probes.append({"kind": "reduction", "reproduced": ok})
-        write_json(out / "probes.json", probes)
-        return ok
+        for offset in range(args.confirmations):
+            result, path = run("candidate", text, offset)
+            ok = not result["pass"] and failure_signature(result, path) == expected
+            probes.append({"kind": "reduction", "seed": seed + 1000 * offset, "reproduced": ok})
+            write_json(out / "probes.json", probes)
+            if not ok:
+                return False
+        return True
 
     reduced, attempts = minimize(before, after, fails, args.budget)
     (out / "reduced-AGENTS.md").write_text(reduced, encoding="utf-8")
     write_json(out / "reduction.json", {"task": args.task, "trial": args.trial, "seed": seed,
                                         "scope": scope, "attempts": attempts,
-                                        "note": "Tentative single-seed reduction. Validate independently."})
+                                        "confirmations": args.confirmations,
+                                        "note": "Validate independently on held-out seeds and tasks."})
     print("Reduced instructions:", out / "reduced-AGENTS.md")
 
 

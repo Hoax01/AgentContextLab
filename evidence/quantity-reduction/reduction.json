@@ -1,0 +1,22 @@
+{
+  "task": "quantity",
+  "trial": 0,
+  "seed": 240,
+  "scope": null,
+  "attempts": [
+    {
+      "kept_groups": [
+        1
+      ],
+      "reproduced": false
+    },
+    {
+      "kept_groups": [
+        0
+      ],
+      "reproduced": true
+    }
+  ],
+  "confirmations": 2,
+  "note": "Validate independently on held-out seeds and tasks."
+}

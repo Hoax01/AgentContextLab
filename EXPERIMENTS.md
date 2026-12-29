@@ -26,10 +26,17 @@ The experiments used the Qwen 1.5B GGUF at `E:\SteamCloudSmokeTest\qwen.gguf` an
 | `repo-experiments/20261230-043939-a8f8ad4e` | ReceiptKit, on-demand context | Both conditions failed all four runs. One trace wrote the original file unchanged. |
 | `repo-experiments/20261230-044109-0750073e` | ReceiptKit, preloaded context | Quantity passed 2/2 baseline and 0/2 candidate. Duplicate-SKU handling failed in both conditions. The quantity policy changed deliberately. A portable example pair is in `evidence/`. |
 | `experiments/20261230-044252-41b03177` | Explicit instruction-read pilot | One of two candidate runs passed and no baseline runs passed. Several runs exhausted the step limit. This small pilot cannot establish an improvement. |
+| `experiments/20261230-044553-dd2cd092` | Reduced low-stock instructions, new seeds | Both new pairs showed baseline pass and candidate fail. The earlier fixture reduction could not remove any unrelated functions within its budget. |
+| `repo-experiments/20261230-044750-9968a07e` | Repeated ReceiptKit quantity and instruction reduction | Baseline passed 2/2 and candidate failed 2/2. The reducer reconfirmed the original pair, then retained a change to the unrelated merge rule in one single-seed probe. Independent validation is essential. |
+| `repo-experiments/20261230-044952-c6018636` | Held-out seeds with the reduced ReceiptKit instruction | Baseline passed 0/3 and the reduced candidate passed 2/3. The original single-seed attribution did not generalize. |
+| `repo-experiments/20261230-045126-eca94445` | ReceiptKit with two-seed reduction | Baseline passed 2/2 and candidate failed 2/2. The reducer confirmed seeds 240 and 1240, then retained the negative-quantity rule change while restoring the merge rule. Probe records are in `evidence/quantity-reduction/`. |
+| `repo-experiments/20261230-045339-5f5bd9e9` | Held-out seeds for the two-seed reduction | Baseline passed 1/3 and reduced candidate passed 0/3. One pair was a regression and two failed in both conditions. The evidence remains weak. |
 
 These experiments are synthetic. The documentation contract was a poor discriminator with this model. The verification candidate explicitly discouraged checks, yet the agent ran them successfully in all eight candidate trials. Neither result establishes a real-world regression.
 
 The policy comparison demonstrates that the evaluator can surface changed outcomes. It cannot establish that those changes were unintended, or that the candidate instructions caused every failure. Three baseline runs hit the step limit, as did one candidate run.
+
+The first ReceiptKit reduction retained an unrelated rule change on a single seed. A multi-seed confirmation option was added to the repository reducer to reduce this source of false attribution. Held-out testing remains necessary.
 
 ## Reading the traces
 

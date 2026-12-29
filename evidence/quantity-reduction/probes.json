@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "baseline",
+    "seed": 240,
+    "pass": true
+  },
+  {
+    "kind": "candidate",
+    "seed": 240,
+    "reproduced": true
+  },
+  {
+    "kind": "baseline",
+    "seed": 1240,
+    "pass": true
+  },
+  {
+    "kind": "candidate",
+    "seed": 1240,
+    "reproduced": true
+  },
+  {
+    "kind": "reduction",
+    "seed": 240,
+    "reproduced": false
+  },
+  {
+    "kind": "reduction",
+    "seed": 240,
+    "reproduced": true
+  },
+  {
+    "kind": "reduction",
+    "seed": 1240,
+    "reproduced": true
+  }
+]

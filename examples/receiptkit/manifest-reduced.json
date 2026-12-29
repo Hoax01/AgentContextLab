@@ -1,0 +1,15 @@
+{
+  "repo_root": "repo",
+  "files": ["receiptkit/__init__.py", "receiptkit/parse.py", "receiptkit/ledger.py", "tests/test_public.py", "README.md"],
+  "writable": ["receiptkit/parse.py", "receiptkit/ledger.py"],
+  "baseline": "baseline.md",
+  "candidate": "reduced-candidate.md",
+  "tasks": [
+    {
+      "id": "quantity",
+      "request": "Fix parse_quantity in receiptkit/parse.py to handle negative quantities according to repository policy. Run the public tests.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{workspace}", "quantity", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{workspace}", "quantity", "hidden"]
+    }
+  ]
+}

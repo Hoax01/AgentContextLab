@@ -60,6 +60,8 @@ For a completed regression, `python -B -m agentlab.repro REPORT_JSON --task TASK
 
 For a trusted repository report, `python -B -m agentlab.reduce_repo REPORT_JSON MANIFEST --task TASK --trial 0 --budget 4 --trust-repo` confirms the pair and reduces the changed root instruction lines. Add `--scope src/AGENTS.md` to reduce a nested instruction file. The tool requires the original harness and model endpoint metadata. Generated code is executed by the configured checks.
 
+Use `--confirmations 2` to require the original pair and each retained reduction to reproduce across two seeds. Additional seeds are offset by 1,000. This increases inference cost and still leaves held-out validation useful.
+
 ## Evidence and limitations
 
 The initial full paired run in `experiments/20261230-035001-34d417c9` produced zero complete passes in either condition across eight pairs. Baseline had correct hidden behavior in 6/8 runs and candidate in 5/8. Both had 0/8 documentation passes. This exposes a limitation of that prompt and contract. It does not establish a regression caused by the candidate instructions.
