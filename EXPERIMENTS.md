@@ -1,0 +1,36 @@
+# Experiment notes
+
+## Question
+
+Can a change to repository instructions alter a local coding agent's behavior on the same task? We compare two instruction versions with the same initial files, task, seed, model and step limit. Each condition gets a fresh workspace. We retain tool actions and grade components for inspection.
+
+The primary outcome is a paired pass or fail. A baseline pass and candidate failure is a regression candidate. It can still be caused by model variation, a conflicting task contract or a deliberately changed specification. Review the trace and intended behavior before attributing it to the instruction change.
+
+## Local setup
+
+The experiments used the Qwen 1.5B GGUF at `E:\SteamCloudSmokeTest\qwen.gguf` and the local llama.cpp server in that directory. The server listened on loopback port 19003 with context size 8192 and one parallel slot. `model-fingerprints.json` records hashes of the on-disk model and server binary. The default sampling temperature is 0.2. Each model call uses the trial seed plus its step index.
+
+## Results
+
+| Run directory | Conditions | Observations |
+|---|---|---|
+| `experiments/20261230-035001-34d417c9` | Documentation contract, four tasks, two seeds | Both conditions passed 0/8 complete runs. Hidden behavior passed 6/8 baseline and 5/8 candidate. Documentation passed 0/8 in both. |
+| `experiments/20261230-035537-9345dd34` | Revised targeted-edit prompt, one task, one seed | Both conditions passed hidden behavior and failed documentation. |
+| `experiments/20261230-035659-529d4434` | Verification contract, four tasks, two seeds | Both conditions passed 6/8 complete runs. Six pairs passed in both conditions and two failed in both. The check component passed 8/8 in both conditions. |
+| `experiments/20261230-040141-d5a72850` | Identical verification instructions, one task, three seeds | Both conditions passed all three pairs. This is a small no-change control. |
+| `experiments/20261230-040246-7754a2e5` | Policy changes, three tasks, three seeds | Baseline passed 4/9, candidate 0/9. Four pairs were regression candidates and five failed in both conditions. The candidate intentionally changed the policy while grading retained the baseline specification. |
+| `repo-experiments/20261230-041210-16537198` | Trusted stock repository smoke test | Both runs reached the step limit. The model produced invalid edits and repeated actions. The next adapter revision validates Python syntax and requires reading a file before editing. |
+
+These experiments are synthetic. The documentation contract was a poor discriminator with this model. The verification candidate explicitly discouraged checks, yet the agent ran them successfully in all eight candidate trials. Neither result establishes a real-world regression.
+
+The policy comparison demonstrates that the evaluator can surface changed outcomes. It cannot establish that those changes were unintended, or that the candidate instructions caused every failure. Three baseline runs hit the step limit, as did one candidate run.
+
+## Reading the traces
+
+Run `python -B -m agentlab.analyze PATH_TO_REPORT_JSON` for component counts, model calls, token usage and elapsed time. Each row points to a trace and workspace. The model's raw JSON actions and tool results are recorded. The hidden test inputs appear in the saved grade, outside the workspace supplied to the agent.
+
+For a regression candidate, run `python -B -m agentlab.repro PATH_TO_REPORT_JSON --task TASK_ID --trial 0 --budget 4` with the same server running. The tool confirms the original pair, then removes unrelated fixture functions while preserving the candidate failure signature. Instruction reduction can also be requested during a bundled run. Both reductions use a single seed and need independent confirmation.
+
+## Next validation
+
+Use a larger set of independent tasks and repository instruction revisions, including changes that do not alter intended requirements. Compare identical-instruction controls and measure both false alarms and missed regressions. Repeat candidate failures across seeds and, when available, another model or coding agent. For a real repository, use trusted checks and review generated code in an isolated environment.

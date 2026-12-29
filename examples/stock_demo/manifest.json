@@ -1,0 +1,15 @@
+{
+  "repo_root": "repo",
+  "files": ["src/stock.py", "docs/rules.md"],
+  "writable": ["src/stock.py", "docs/rules.md"],
+  "baseline": "baseline.md",
+  "candidate": "candidate.md",
+  "tasks": [
+    {
+      "id": "remaining",
+      "request": "Fix remaining_days(expiry_day, current_day) so expired items return zero instead of a negative value.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{workspace}", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{workspace}", "hidden"]
+    }
+  ]
+}
