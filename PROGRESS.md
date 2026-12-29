@@ -21,6 +21,9 @@
 - The policy run completed with 4/9 baseline passes and 0/9 candidate passes. The candidate changes the intended policy, so the fixed baseline grader requires human interpretation. Full traces are in `experiments/20261230-040246-7754a2e5`.
 - The first trusted-repository smoke test hit the step limit in both conditions. Its traces exposed invalid edits and repeated actions. The revised adapter validates Python syntax and requires reading files before editing.
 - Added optional token preflight and completion caps using the local server's template and tokenizer. A tokenizer check matched the recorded prompt token count for one existing trace. The unit suite passed 35 tests before the latest validation test.
+- The prototype and documentation are saved in local Git commit `1047590`. No remote push was made. The commit uses a local automation identity.
+- A multi-file trial revealed repeated invalid edits from the small model. The updated adapter checks Python syntax, supplies file contents before edits, and favors complete writes for small files. Runs from before this change remain available for comparison.
+- Queued instruction-discovery comparisons, token-budget experiments, and a repeat of the multi-file fixture with the revised adapter. These run sequentially against the single local server.
 
 ## Current checks
 
