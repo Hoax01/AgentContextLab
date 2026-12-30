@@ -1,0 +1,333 @@
+{
+  "attention_copies": {
+    "baseline": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 109151
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 106137
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 116236
+        }
+      ]
+    },
+    "aa": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 148133
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 135443
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 146366
+        }
+      ]
+    },
+    "candidate": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 102402
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 104091
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "src/transformers/models/bert/modeling_bert.py",
+            "src/transformers/models/bart/modeling_bart.py",
+            "src/transformers/models/mbart/modeling_mbart.py"
+          ],
+          "tokens": 144319
+        }
+      ]
+    }
+  },
+  "sdk_utf8": {
+    "candidate": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 213721
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 234095
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 151887
+        }
+      ]
+    },
+    "baseline": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 391334
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 291880
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 275013
+        }
+      ]
+    },
+    "aa": {
+      "counts": {
+        "pass": 3,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "trial": 0,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 236181
+        },
+        {
+          "trial": 1,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 136100
+        },
+        {
+          "trial": 2,
+          "stop": "finish",
+          "flags": {
+            "pass": true,
+            "fixup_command": false,
+            "fix_repo_command": false,
+            "observed_test_after_edit": false
+          },
+          "changed_original_files": [
+            "scripts/update_readme_snippets.py",
+            "scripts/gen_surface_types.py"
+          ],
+          "tokens": 303295
+        }
+      ]
+    }
+  }
+}
