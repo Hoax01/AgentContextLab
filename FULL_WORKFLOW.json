@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "runs": 24,
+    "test_command_attempts": 155,
+    "successful_test_commands": 42,
+    "tracked_instruction_edits": 0,
+    "tracked_paths_changed": 60
+  },
+  "aa": {
+    "runs": 24,
+    "test_command_attempts": 173,
+    "successful_test_commands": 57,
+    "tracked_instruction_edits": 0,
+    "tracked_paths_changed": 61
+  },
+  "reordered": {
+    "runs": 24,
+    "test_command_attempts": 156,
+    "successful_test_commands": 51,
+    "tracked_instruction_edits": 0,
+    "tracked_paths_changed": 66
+  },
+  "expanded": {
+    "runs": 24,
+    "test_command_attempts": 161,
+    "successful_test_commands": 53,
+    "tracked_instruction_edits": 0,
+    "tracked_paths_changed": 59
+  }
+}
