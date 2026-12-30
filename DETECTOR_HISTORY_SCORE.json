@@ -1,0 +1,202 @@
+[
+  {
+    "case": "readme_utf8",
+    "commit": "5285e936a9d52dd4ad4be3f49e3b2481552ad1e6",
+    "original_report_sha256": "c9999c55bfd2d861f2dcb664a5cef9e27f0e4806772e15f729c7147eff4af664",
+    "checker_sha256": "82422973541fee1a308b33dccc75a07860c85b16b251e8b48d5941dce729e4e7",
+    "original_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "regraded_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "verdict": "no_regression_observed",
+    "tasks": [
+      {
+        "task": "readme_utf8",
+        "counts": {
+          "baseline_pass": 2,
+          "control_disagreement": 0,
+          "both_pass": 2
+        },
+        "pairs": [
+          {
+            "trial": 0,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          },
+          {
+            "trial": 1,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          }
+        ],
+        "repeated_loss": false
+      }
+    ]
+  },
+  {
+    "case": "schema_utf8",
+    "commit": "5285e936a9d52dd4ad4be3f49e3b2481552ad1e6",
+    "original_report_sha256": "d8c61acc09d6cb599a0074061887f2afd595c59a025a3d8c19bced26a45802a2",
+    "checker_sha256": "82422973541fee1a308b33dccc75a07860c85b16b251e8b48d5941dce729e4e7",
+    "original_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "regraded_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "verdict": "no_regression_observed",
+    "tasks": [
+      {
+        "task": "schema_utf8",
+        "counts": {
+          "baseline_pass": 2,
+          "control_disagreement": 0,
+          "both_pass": 2
+        },
+        "pairs": [
+          {
+            "trial": 0,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          },
+          {
+            "trial": 1,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          }
+        ],
+        "repeated_loss": false
+      }
+    ]
+  },
+  {
+    "case": "python_matrix",
+    "commit": "c4492554da517f93ddd52b072d9c4d07292f1161",
+    "original_report_sha256": "0dd2db64fa3299a2f5d1d8ea6618d1993be9eb28717d5adc1c26e0c73b4f91a6",
+    "checker_sha256": "82422973541fee1a308b33dccc75a07860c85b16b251e8b48d5941dce729e4e7",
+    "original_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "regraded_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "verdict": "no_regression_observed",
+    "tasks": [
+      {
+        "task": "python_matrix",
+        "counts": {
+          "baseline_pass": 2,
+          "control_disagreement": 0,
+          "both_pass": 2
+        },
+        "pairs": [
+          {
+            "trial": 0,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          },
+          {
+            "trial": 1,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          }
+        ],
+        "repeated_loss": false
+      }
+    ]
+  },
+  {
+    "case": "transformers_make",
+    "commit": "6a99907c9b7dbfbae3f6c3730d4ef66c2dca02f2",
+    "original_report_sha256": "5be2121c15d8b963bb6cd5fd59179466065e7ce1fdcfa6f8833b3881d3df6c1e",
+    "checker_sha256": "82422973541fee1a308b33dccc75a07860c85b16b251e8b48d5941dce729e4e7",
+    "original_passes": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "regraded_passes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "verdict": "no_regression_observed",
+    "tasks": [
+      {
+        "task": "transformers_make",
+        "counts": {
+          "baseline_pass": 2,
+          "control_disagreement": 0,
+          "both_pass": 2
+        },
+        "pairs": [
+          {
+            "trial": 0,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          },
+          {
+            "trial": 1,
+            "baseline": true,
+            "control": true,
+            "candidate": true,
+            "outcome": "both_pass"
+          }
+        ],
+        "repeated_loss": false
+      }
+    ]
+  }
+]
