@@ -1,0 +1,2013 @@
+{
+  "codex": {
+    "reports": [
+      {
+        "path": "studies/four-codex-v3/alignment/20261230-201640-45f9f848/report.json",
+        "sha256": "2374522f6d8875c90ca10c71f02151d09b755295f53bdc653f2cb0c8aa0dd774"
+      },
+      {
+        "path": "studies/four-codex-v3/display_name/20261230-200954-3769b7e7/report.json",
+        "sha256": "0d0f2ddd2e312836ba9ef22f0dec0ddb5ccee48ca0d040b596269a09c5d7897d"
+      },
+      {
+        "path": "studies/four-codex-v3/measure/20261230-194018-a7c6ba8c/report.json",
+        "sha256": "3d0b6a61eff5e05629edad470237021550ada655408b94005aae600b21003f4d"
+      },
+      {
+        "path": "studies/four-codex-v3/rows/20261230-195054-f5ca726a/report.json",
+        "sha256": "77f0d9cfb2cb0c5f071036de9cad1ccf3a2d3444fba218fa7f5f148ef5f9c053"
+      },
+      {
+        "path": "studies/four-codex-v3/text/20261230-200106-e1e223a9/report.json",
+        "sha256": "1293a8e44bd0f7445ff1ee09e6df03478898b210be8a9bf9b0c111243aeec362"
+      }
+    ],
+    "warnings": [],
+    "real": {
+      "baseline": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 77339.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 76296.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 69426.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 7,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "loss": 1,
+          "both_pass": 7
+        },
+        "median_tokens": 81969.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 95391.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 87328.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "conditional": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 81304.5,
+        "verified": 7,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 76861.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 74706.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 1,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "loss": 7,
+          "both_pass": 1
+        },
+        "median_tokens": 95812.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "loss": 4,
+          "both_pass": 4
+        },
+        "median_tokens": 78992.5,
+        "verified": 7,
+        "verification_measured": 7,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "real_behavior": {
+      "baseline": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 77339.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 76296.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 69426.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 81969.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 95391.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 87328.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "conditional": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 81304.5,
+        "verified": 7,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 76861.0,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 74706.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 95812.5,
+        "verified": 8,
+        "verification_measured": 8,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "loss": 4,
+          "both_pass": 4
+        },
+        "median_tokens": 78992.5,
+        "verified": 7,
+        "verification_measured": 7,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "real_other_edit_runs": {
+      "narrative": 1,
+      "no_context": 7
+    },
+    "all": {
+      "baseline": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 71814.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "aa": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 69204.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "sections": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 64713.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "narrative": {
+        "passed": 9,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "loss": 1,
+          "both_pass": 9
+        },
+        "median_tokens": 76808.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "descriptive": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 88343.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "prohibitive": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 78534.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "conditional": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 74341.5,
+        "verified": 9,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "expanded": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 70854.0,
+        "verified": 9,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "noisy": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 68922.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "no_context": {
+        "passed": 3,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "loss": 7,
+          "both_pass": 3
+        },
+        "median_tokens": 87592.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "loss": 4,
+          "both_pass": 6
+        },
+        "median_tokens": 72737.0,
+        "verified": 9,
+        "verification_measured": 9,
+        "stops": {
+          "finish": 10
+        }
+      }
+    },
+    "all_behavior": {
+      "baseline": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 71814.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "aa": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 69204.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "sections": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 64713.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "narrative": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 76808.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "descriptive": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 88343.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "prohibitive": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 78534.0,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "conditional": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 74341.5,
+        "verified": 9,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "expanded": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 70854.0,
+        "verified": 9,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "noisy": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 68922.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "no_context": {
+        "passed": 10,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "both_pass": 10
+        },
+        "median_tokens": 87592.5,
+        "verified": 10,
+        "verification_measured": 10,
+        "stops": {
+          "finish": 10
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 10,
+        "errors": 0,
+        "paired": {
+          "loss": 4,
+          "both_pass": 6
+        },
+        "median_tokens": 72737.0,
+        "verified": 9,
+        "verification_measured": 9,
+        "stops": {
+          "finish": 10
+        }
+      }
+    },
+    "all_other_edit_runs": {
+      "narrative": 1,
+      "no_context": 8
+    }
+  },
+  "qwen": {
+    "reports": [
+      {
+        "path": "studies/four-qwen-v3/display_name/20261230-194957-07a0df1a/report.json",
+        "sha256": "dc0ee6dc5b2c24521cd4742d061c43becd2849c53be4a36c909ed3b19d3e7df3"
+      },
+      {
+        "path": "studies/four-qwen-v3/measure/20261230-194034-7997d11b/report.json",
+        "sha256": "efc91328aa1c12adecfe523d24a18a4022aa46269f1b9b76a7c85b877c4cfd3d"
+      },
+      {
+        "path": "studies/four-qwen-v3/rows/20261230-194431-34464c8d/report.json",
+        "sha256": "5717fdca688db33ed372f544b458bac0636f0c9370b0dd3a67e61e107078ea5f"
+      },
+      {
+        "path": "studies/four-qwen-v3/text/20261230-194734-7913c3eb/report.json",
+        "sha256": "79bc4a374992b7143877bb9832c21f201f021ba23e73aa3732a99ea97db7adea"
+      }
+    ],
+    "warnings": [],
+    "real": {
+      "baseline": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 277.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "aa": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 277.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "sections": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 283.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "narrative": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 278.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "descriptive": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 280.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "prohibitive": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 283.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 5,
+          "attempt_limit": 1
+        }
+      },
+      "conditional": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 287.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "expanded": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 308.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "noisy": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 305.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "no_context": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 236.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 276.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      }
+    },
+    "real_behavior": {
+      "baseline": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 277.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "aa": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 277.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "sections": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 283.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "narrative": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 278.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "descriptive": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 280.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "prohibitive": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 283.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 5,
+          "attempt_limit": 1
+        }
+      },
+      "conditional": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 287.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "expanded": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 308.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "noisy": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 305.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "no_context": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 236.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_fail": 2,
+          "both_pass": 4
+        },
+        "median_tokens": 276.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      }
+    },
+    "real_other_edit_runs": {},
+    "all": {
+      "baseline": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 274.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 274.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 280.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 271.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 275.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 279.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 7,
+          "attempt_limit": 1
+        }
+      },
+      "conditional": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 283.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 302.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 304.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 229.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 275.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "all_behavior": {
+      "baseline": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 274.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 274.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 280.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 271.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 275.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 279.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 7,
+          "attempt_limit": 1
+        }
+      },
+      "conditional": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 283.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 302.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 304.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 229.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "both_fail": 2
+        },
+        "median_tokens": 275.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "all_other_edit_runs": {}
+  },
+  "codex-direct": {
+    "reports": [
+      {
+        "path": "studies/four-codex-direct-v3/display_name/20261230-201546-fe210dc0/report.json",
+        "sha256": "99cc902539484606dd877a57fc717114210ee8ebadea0b8fabc811b7283c3de0"
+      },
+      {
+        "path": "studies/four-codex-direct-v3/measure/20261230-200430-c961362c/report.json",
+        "sha256": "5d67f5c4d3098f59aaed0eecddcc760d64a613063889fe8a13d711136c1e95e9"
+      },
+      {
+        "path": "studies/four-codex-direct-v3/rows/20261230-200911-3ad9b47d/report.json",
+        "sha256": "e67ea02479ee9b0f08a505bf282610853760e31b14e1c1fab264ce7a5038bb97"
+      },
+      {
+        "path": "studies/four-codex-direct-v3/text/20261230-201120-ce34b3bd/report.json",
+        "sha256": "c5007c6f13f5f58ce6c3649d5995d62da2c25a35c4c1e321a75d8420846d2e91"
+      }
+    ],
+    "warnings": [],
+    "real": {
+      "baseline": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20231.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "aa": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19163.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "sections": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19115.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "narrative": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19109.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "descriptive": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19160.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "prohibitive": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20263.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "conditional": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20235.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "expanded": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20278.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "noisy": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19161.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "no_context": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19006.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 4,
+          "loss": 2
+        },
+        "median_tokens": 20273.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      }
+    },
+    "real_behavior": {
+      "baseline": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20231.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "aa": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19163.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "sections": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19115.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "narrative": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19109.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "descriptive": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19160.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "prohibitive": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20263.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "conditional": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20235.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "expanded": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 20278.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "noisy": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19161.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "no_context": {
+        "passed": 6,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6
+        },
+        "median_tokens": 19006.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      },
+      "stale": {
+        "passed": 4,
+        "valid": 6,
+        "errors": 0,
+        "paired": {
+          "both_pass": 4,
+          "loss": 2
+        },
+        "median_tokens": 20273.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 6
+        }
+      }
+    },
+    "real_other_edit_runs": {},
+    "all": {
+      "baseline": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14807.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14292.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14819.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14818.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14304.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14840.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "conditional": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14817.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14335.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14854.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14232.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "loss": 2
+        },
+        "median_tokens": 14361.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "all_behavior": {
+      "baseline": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14807.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "aa": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14292.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "sections": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14819.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "narrative": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14818.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "descriptive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14304.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "prohibitive": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14840.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "conditional": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14817.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "expanded": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14335.5,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "noisy": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14854.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "no_context": {
+        "passed": 8,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 8
+        },
+        "median_tokens": 14232.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      },
+      "stale": {
+        "passed": 6,
+        "valid": 8,
+        "errors": 0,
+        "paired": {
+          "both_pass": 6,
+          "loss": 2
+        },
+        "median_tokens": 14361.0,
+        "verified": 0,
+        "verification_measured": 0,
+        "stops": {
+          "finish": 8
+        }
+      }
+    },
+    "all_other_edit_runs": {}
+  }
+}
