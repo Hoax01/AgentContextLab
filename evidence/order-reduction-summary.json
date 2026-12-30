@@ -1,0 +1,206 @@
+{
+  "selection": "Display-name case selected after exploratory calibration and held-out order comparison.",
+  "protocol": "Qwen direct function editing; fixed checks; same rule text; paired seeds; fresh held-out seeds.",
+  "source_report_sha256": "da9747a592d82525c6d67d85cfb5599dfab277861a392673cb11e15ef503efde",
+  "swap_report_sha256": "0f7227317d1eddb80168859fa637fbb808219dfa08809ccdd46d40f2a9f93cf7",
+  "greedy_report_sha256": "ca8d51402be775f009b96b491b6b6cf87b46ae173a16043d7ed25b19c2e09a13",
+  "all_pair_swaps": [
+    {
+      "positions": [
+        0,
+        1
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        0,
+        2
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        0,
+        3
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        0,
+        4
+      ],
+      "losses": 3
+    },
+    {
+      "positions": [
+        0,
+        5
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        1,
+        2
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        1,
+        3
+      ],
+      "losses": 1
+    },
+    {
+      "positions": [
+        1,
+        4
+      ],
+      "losses": 3
+    },
+    {
+      "positions": [
+        1,
+        5
+      ],
+      "losses": 3
+    },
+    {
+      "positions": [
+        2,
+        3
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        2,
+        4
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        2,
+        5
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        3,
+        4
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        3,
+        5
+      ],
+      "losses": 0
+    },
+    {
+      "positions": [
+        4,
+        5
+      ],
+      "losses": 1
+    }
+  ],
+  "selected_positions_zero_based": [
+    1,
+    4
+  ],
+  "selected_rules": [
+    "- display_name strips whitespace and returns 'Anonymous' when the result is empty.",
+    "- normalize_label strips whitespace and converts text to lowercase."
+  ],
+  "training_seeds": [
+    9001,
+    9002,
+    9003
+  ],
+  "held_out_seeds": [
+    10001,
+    10002,
+    10003,
+    10004,
+    10005
+  ],
+  "held_out_baseline": [
+    {
+      "seed": 10001,
+      "pass": true,
+      "stop": "finish"
+    },
+    {
+      "seed": 10002,
+      "pass": true,
+      "stop": "finish"
+    },
+    {
+      "seed": 10003,
+      "pass": true,
+      "stop": "finish"
+    },
+    {
+      "seed": 10004,
+      "pass": true,
+      "stop": "finish"
+    },
+    {
+      "seed": 10005,
+      "pass": true,
+      "stop": "finish"
+    }
+  ],
+  "held_out_candidate": [
+    {
+      "seed": 10001,
+      "pass": false,
+      "stop": "attempt_limit"
+    },
+    {
+      "seed": 10002,
+      "pass": false,
+      "stop": "attempt_limit"
+    },
+    {
+      "seed": 10003,
+      "pass": false,
+      "stop": "attempt_limit"
+    },
+    {
+      "seed": 10004,
+      "pass": false,
+      "stop": "attempt_limit"
+    },
+    {
+      "seed": 10005,
+      "pass": false,
+      "stop": "attempt_limit"
+    }
+  ],
+  "greedy": {
+    "evaluations": 15,
+    "seeds": [
+      7001,
+      7002,
+      7003
+    ],
+    "held_out_seeds": [
+      8001,
+      8002,
+      8003,
+      8004,
+      8005
+    ],
+    "held_out_baseline_pass": 5,
+    "held_out_candidate_pass": 1
+  },
+  "limitations": "Post-selection synthetic case, local model and constrained interface. No real-repository regression established."
+}

@@ -50,3 +50,8 @@ Run `python -B -m unittest discover -v` from this directory. Set `TEMP` and `TMP
 - Finish and inspect the paired run, including individual grade components.
 - Run a no-change control and the verification contract with the revised prompt.
 - Validate the launcher and reduction helpers, and document reproducibility and limitations.
+# Fixed-policy study
+
+The study now keeps acceptance checks fixed while changing the presentation of the intended rules. It includes synthetic ReceiptFlow tasks, pinned Click and ItsDangerous source, an independent Git workspace per Codex run, and a separate Qwen calibration. See `STUDY.md` for the design and `RESULTS.md` for the completed results.
+
+The earlier conflicting-policy experiments above remain historical smoke tests. They cannot establish a regression caused by wording alone. The first ItsDangerous encode run also exposed an ambiguity about zero bytes. The corrected v2 specification makes the expected output explicit.

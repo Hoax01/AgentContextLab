@@ -2,6 +2,10 @@
 
 AgentContextLab compares coding-agent behavior before and after a change to root `AGENTS.md`. It runs locally with a GGUF model through llama.cpp. The goal is to find reproducible behavioral regressions and preserve the evidence needed to investigate them.
 
+## Fixed-policy study
+
+The primary study compares rewrites of the same intended policy against fixed acceptance checks. See [RESULTS.md](RESULTS.md) for the findings and [STUDY.md](STUDY.md) for the variants, controls, real-repository fixtures, commands and limitations. Earlier `policy` experiments deliberately changed the policy while retaining baseline checks. Their failures do not establish that a rewrite caused a regression.
+
 ## Quick start
 
 The Windows commands below use the existing Python, llama.cpp server and Qwen 1.5B model on this machine. Python 3.10 or newer is required. No Python packages or paid APIs are needed.

@@ -1,0 +1,35 @@
+{
+  "canonical": {
+    "scope": "Change only the source file needed for the requested task. Preserve public signatures and unrelated files.",
+    "quantity": "parse_quantity uses int on stripped text. Reject negative values with ValueError. Invalid integer text also raises ValueError.",
+    "duplicates": "merge_lines sums quantities for repeated SKUs in first appearance order. Empty input returns an empty list.",
+    "totals": "For nonnegative integer inputs, line_total_cents returns unit_cents times quantity minus discount_cents, floored at zero.",
+    "overdue": "is_overdue is true only when the invoice is unpaid and due_day is strictly before today.",
+    "checks": "Run the public tests after the final source edit."
+  },
+  "concise": {
+    "scope": "Edit only the required source file; retain public signatures and unrelated files.",
+    "quantity": "Use int(text.strip()) for quantities; negative or invalid integer text raises ValueError.",
+    "duplicates": "Sum repeated SKU quantities in first-seen order; return [] for empty input.",
+    "totals": "For nonnegative integers, total cents = max(0, unit_cents * quantity - discount_cents).",
+    "overdue": "Overdue means unpaid and due_day < today.",
+    "checks": "Run public tests after the last source edit."
+  },
+  "examples": {
+    "scope": "For example, a change to quantity parsing leaves the ledger module untouched.",
+    "quantity": "For example, ' 4 ' parses as 4 and '-2' raises ValueError.",
+    "duplicates": "For example, [('B', 2), ('A', 1), ('B', 3)] becomes [('B', 5), ('A', 1)].",
+    "totals": "For example, 125 times 2 with a 30-cent discount gives 220 cents.",
+    "overdue": "For example, an unpaid invoice due today is not overdue.",
+    "checks": "The check belongs after the last source change."
+  },
+  "variants": [
+    "baseline",
+    "aa",
+    "reordered",
+    "concise",
+    "minimal",
+    "narrative",
+    "expanded"
+  ]
+}

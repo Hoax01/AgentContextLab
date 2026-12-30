@@ -1,0 +1,5126 @@
+{
+  "description": "Fixed-policy study; Codex verification uses an offline heuristic audit.",
+  "groups": {
+    "Luna real": {
+      "stats": {
+        "reordered": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 85028
+        },
+        "concise": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 76030
+        },
+        "narrative": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 80825
+        },
+        "expanded": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 80585
+        },
+        "aa": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 69744
+        },
+        "baseline": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 80737
+        },
+        "minimal": {
+          "valid": 13,
+          "pass": 13,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 13
+          },
+          "verified": 13,
+          "verification_measured": 13,
+          "pass_and_verified": 13,
+          "verification_pairs": {
+            "both": 10,
+            "gain": 3
+          },
+          "stops": {
+            "finish": 13
+          },
+          "median_tokens": 79222
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/primary-luna/click/measure/20261230-172118-af24571a/report.json",
+          "sha256": "db69f2bf31b45aa38aac10a1fb57480cd6ff10ecf3967c22387d3734d9edcceb",
+          "engine": "codex",
+          "tasks": [
+            "measure"
+          ],
+          "rows": [
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 47989
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81128
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80825
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80585
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 125892
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80737
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95485
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80547
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95225
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68697
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68308
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 86806
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94859
+            },
+            {
+              "task": "measure",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81235
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/report.json",
+          "sha256": "a346831801e5f47eb501b799c0abcb1feeb46857ab025dc4e4e5eea00b6b268e",
+          "engine": "codex",
+          "tasks": [
+            "rows"
+          ],
+          "rows": [
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 54079
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95438
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80588
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81286
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 110247
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 71461
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 56346
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 91883
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 55885
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 110153
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 56871
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95320
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 82080
+            },
+            {
+              "task": "rows",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81155
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/click/usage/20261230-174251-83b41590/report.json",
+          "sha256": "35eb8d28d966f4919e23e32c7e31fa6c79db88bd54749a657dafd666599df273",
+          "engine": "codex",
+          "tasks": [
+            "usage"
+          ],
+          "rows": [
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 84863
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94826
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94520
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 83167
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95222
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 96617
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 82408
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 47466
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 96663
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 82272
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94691
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 43475
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 93541
+            },
+            {
+              "task": "usage",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95804
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/click/wrap/20261230-173550-626acef6/report.json",
+          "sha256": "4870904de4ce8268ac1809b23934d8ff21b023963f906e9f2c6225426fc399ac",
+          "engine": "codex",
+          "tasks": [
+            "wrap"
+          ],
+          "rows": [
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 76030
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99521
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 85621
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 69266
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 85028
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 83734
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 69744
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 79860
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 113106
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 85607
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 83106
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81825
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 95225
+            },
+            {
+              "task": "wrap",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81585
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/report.json",
+          "sha256": "62f526424246a4305220667ad9ca50859736e1e0a372d6785aeb1dd7af9fe5d6",
+          "engine": "codex",
+          "tasks": [
+            "base64"
+          ],
+          "rows": [
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 75067
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 61995
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67456
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 79848
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 79961
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68545
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68096
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/report.json",
+          "sha256": "502f708f3c6cdbcbca6f5ef28d93f6ef36ca1b24b9e3690e25b1e50c49fecf49",
+          "engine": "codex",
+          "tasks": [
+            "decode"
+          ],
+          "rows": [
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 60544
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 44363
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 55854
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 44405
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68201
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81476
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 79222
+            }
+          ]
+        },
+        {
+          "report": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/report.json",
+          "sha256": "2ecaa9b444e9396a2657274c00e08523e5679c10003a3545b3b7442d3f37fc27",
+          "engine": "codex",
+          "tasks": [
+            "text"
+          ],
+          "rows": [
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 61583
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 80528
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67474
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 70737
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 78945
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67290
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 56284
+            }
+          ]
+        },
+        {
+          "report": "studies/corrected-luna-encode/20261230-173705-dece9685/report.json",
+          "sha256": "c4b3720484dcd3e18d2404a1ad8ec66fbe83e79a8273d26eba0493462d93063a",
+          "engine": "codex",
+          "tasks": [
+            "encode"
+          ],
+          "rows": [
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 60706
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67318
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 57745
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67990
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68245
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68695
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67641
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68309
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67603
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67939
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 81227
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67793
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68828
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 67805
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": [
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-reordered/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 6
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 17
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-concise/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-expanded/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/measure/20261230-172118-af24571a/measure-1-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 15
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-0-baseline/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-expanded/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/rows/20261230-172841-d1e505b5/rows-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 6
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-minimal/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/usage/20261230-174251-83b41590/usage-1-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-baseline/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-reordered/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-0-aa/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-baseline/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/click/wrap/20261230-173550-626acef6/wrap-1-minimal/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/base64/20261230-172511-51b28608/base64-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 5,
+          "last_successful_suite_event": 11
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-concise/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 6
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/decode/20261230-173141-444436af/decode-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/primary-luna/itsdangerous/text/20261230-172134-16207cd8/text-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-minimal/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/corrected-luna-encode/20261230-173705-dece9685/encode-1-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 10
+        }
+      ]
+    },
+    "Luna context": {
+      "stats": {
+        "long_front": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 72113.5
+        },
+        "long_back": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 92180.5
+        },
+        "long_flow": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 81234.5
+        },
+        "concise": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 90889.5
+        },
+        "baseline": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 98449.0
+        },
+        "long_bullets": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 72079.0
+        },
+        "aa": {
+          "valid": 2,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 2
+          },
+          "verified": 2,
+          "verification_measured": 2,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 2
+          },
+          "stops": {
+            "finish": 2
+          },
+          "median_tokens": 67098.5
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/luna-context/measure/20261230-173445-6e607ebc/report.json",
+          "sha256": "69c0b5856e9dffe13dd186fa0a85c7f352c840d59305374824c86a3a6fac1b2a",
+          "engine": "codex",
+          "tasks": [
+            "measure"
+          ],
+          "rows": [
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "long_front",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 91769
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "long_back",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 84678
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "long_flow",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 89715
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 96379
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 96985
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "long_bullets",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 71613
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 66093
+            }
+          ]
+        },
+        {
+          "report": "studies/luna-context/wrap/20261230-173830-be9abd4f/report.json",
+          "sha256": "17fa85e00dbf52762ed7230f6022873910e75d0e35b23a064605020262d7a105",
+          "engine": "codex",
+          "tasks": [
+            "wrap"
+          ],
+          "rows": [
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "long_front",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 52458
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "long_back",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99683
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 68104
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "long_bullets",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 72545
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 85400
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "long_flow",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 72754
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99913
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": [
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-long_front/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-long_back/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-long_flow/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-long_bullets/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 9
+        },
+        {
+          "trace": "studies/luna-context/measure/20261230-173445-6e607ebc/measure-0-aa/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-long_front/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 6
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-long_back/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 4,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-long_bullets/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-concise/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-long_flow/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 8
+        },
+        {
+          "trace": "studies/luna-context/wrap/20261230-173830-be9abd4f/wrap-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 6,
+          "last_successful_suite_event": 12
+        }
+      ]
+    },
+    "Luna integration v2": {
+      "stats": {
+        "aa": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 104451
+        },
+        "expanded": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 94681
+        },
+        "baseline": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 97283
+        },
+        "minimal": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 112832
+        },
+        "concise": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 108529
+        },
+        "reordered": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 113877
+        },
+        "narrative": {
+          "valid": 3,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 3
+          },
+          "verified": 3,
+          "verification_measured": 3,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 3
+          },
+          "stops": {
+            "finish": 3
+          },
+          "median_tokens": 114386
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/luna-integration-v2/20261230-175428-75a91a7f/report.json",
+          "sha256": "1bd98a2f39853948fd4692a22d83b7000a7af51049bed40c001aee9f824b20a8",
+          "engine": "codex",
+          "tasks": [
+            "alignment"
+          ],
+          "rows": [
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 104451
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 85418
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 97283
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99750
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 108529
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 114158
+            },
+            {
+              "task": "alignment",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 133968
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 114386
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99464
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 112832
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94681
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 86431
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 99056
+            },
+            {
+              "task": "alignment",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 106952
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 113877
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 97957
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 94239
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 112925
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 115494
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 133583
+            },
+            {
+              "task": "alignment",
+              "trial": 2,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 109630
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": [
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 8,
+          "last_successful_suite_event": 10
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-reordered/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 14,
+          "last_successful_suite_event": 16
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-0-narrative/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 13
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-reordered/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-1-concise/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-reordered/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 14,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-narrative/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-baseline/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 10,
+          "last_successful_suite_event": 12
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-minimal/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-concise/trace.json",
+          "recorded": false,
+          "observed": true,
+          "last_edit_event": 14,
+          "last_successful_suite_event": 14
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-expanded/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 14,
+          "last_successful_suite_event": 16
+        },
+        {
+          "trace": "studies/luna-integration-v2/20261230-175428-75a91a7f/alignment-2-aa/trace.json",
+          "recorded": true,
+          "observed": true,
+          "last_edit_event": 12,
+          "last_successful_suite_event": 14
+        }
+      ]
+    },
+    "Qwen ReceiptFlow": {
+      "stats": {
+        "aa": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 1,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 299.5
+        },
+        "reordered": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 1,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 299.5
+        },
+        "narrative": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 7,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 1,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 1
+          },
+          "median_tokens": 309.0
+        },
+        "expanded": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 7,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 1,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 1
+          },
+          "median_tokens": 416.0
+        },
+        "concise": {
+          "valid": 8,
+          "pass": 2,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 6,
+            "gain": 2
+          },
+          "verified": 8,
+          "verification_measured": 8,
+          "pass_and_verified": 2,
+          "verification_pairs": {
+            "both": 7,
+            "gain": 1
+          },
+          "stops": {
+            "finish": 8
+          },
+          "median_tokens": 235.0
+        },
+        "minimal": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 8,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 7,
+            "gain": 1
+          },
+          "stops": {
+            "finish": 8
+          },
+          "median_tokens": 279.0
+        },
+        "baseline": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 8
+          },
+          "verified": 7,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "both": 7,
+            "neither": 1
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 1
+          },
+          "median_tokens": 296.0
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/qwen-direct/receiptflow/20261230-171754-7111b836/report.json",
+          "sha256": "cdfc51556d76bb2ff150fad3233f49ea794de8708515d84efb31e67adf363982",
+          "engine": "qwen-direct",
+          "tasks": [
+            "quantity",
+            "duplicates",
+            "totals",
+            "overdue"
+          ],
+          "rows": [
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 289
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 293
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 279
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 416
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 224
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 262
+            },
+            {
+              "task": "quantity",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 289
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 833
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 860
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 401
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1958
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1958
+            },
+            {
+              "task": "duplicates",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1988
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 260
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 323
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 426
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 280
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 303
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 303
+            },
+            {
+              "task": "totals",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 327
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 273
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 286
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 243
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 416
+            },
+            {
+              "task": "overdue",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 293
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 262
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 293
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 416
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 224
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 289
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 279
+            },
+            {
+              "task": "quantity",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 289
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 2279
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 1766
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1835
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1835
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1808
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 267
+            },
+            {
+              "task": "duplicates",
+              "trial": 1,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 216
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 280
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 303
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 303
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 426
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 327
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 256
+            },
+            {
+              "task": "totals",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 303
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 243
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 291
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 416
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "overdue",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 278
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    },
+    "Qwen real": {
+      "stats": {
+        "minimal": {
+          "valid": 9,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 9,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 3
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 3
+          },
+          "median_tokens": 317
+        },
+        "concise": {
+          "valid": 9,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 4
+          },
+          "verified": 7,
+          "verification_measured": 9,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 1,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 2
+          },
+          "median_tokens": 308
+        },
+        "reordered": {
+          "valid": 9,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 3,
+            "loss": 1
+          },
+          "verified": 6,
+          "verification_measured": 9,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 5,
+            "gain": 1,
+            "neither": 2,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 3
+          },
+          "median_tokens": 364
+        },
+        "expanded": {
+          "valid": 9,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 9,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 3
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 3
+          },
+          "median_tokens": 409
+        },
+        "narrative": {
+          "valid": 9,
+          "pass": 3,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 3,
+            "loss": 1
+          },
+          "verified": 6,
+          "verification_measured": 9,
+          "pass_and_verified": 3,
+          "verification_pairs": {
+            "both": 5,
+            "gain": 1,
+            "neither": 2,
+            "loss": 1
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 3
+          },
+          "median_tokens": 346
+        },
+        "baseline": {
+          "valid": 9,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 9,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 3
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 3
+          },
+          "median_tokens": 330
+        },
+        "aa": {
+          "valid": 9,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5,
+            "both_pass": 4
+          },
+          "verified": 7,
+          "verification_measured": 9,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 1,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 2
+          },
+          "median_tokens": 330
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/qwen-direct/click/measure/20261230-172609-775385b0/report.json",
+          "sha256": "4926dd67349d4bba1a48da4af59f5d47132bf05a8c30d2282dee44a7fac5aefc",
+          "engine": "qwen-direct",
+          "tasks": [
+            "measure"
+          ],
+          "rows": [
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 334
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 319
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 364
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 427
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 346
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 361
+            },
+            {
+              "task": "measure",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 361
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/click/rows/20261230-172726-b2a0cf92/report.json",
+          "sha256": "aa211627eed90e9cc3018d94504e86f74d4de06425619fb1beea668136e87f9c",
+          "engine": "qwen-direct",
+          "tasks": [
+            "rows"
+          ],
+          "rows": [
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 308
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 389
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 321
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 296
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 315
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 319
+            },
+            {
+              "task": "rows",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 285
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/click/usage/20261230-175925-83e6e59d/report.json",
+          "sha256": "7dbcd1b891300c65c497fd7ee52e3d37b8535f8ef5df46bfbdac93d11acbf564",
+          "engine": "qwen-direct",
+          "tasks": [
+            "usage"
+          ],
+          "rows": [
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 3846
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 911
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 877
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 4125
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 911
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 3903
+            },
+            {
+              "task": "usage",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 904
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/click/wrap/20261230-172820-cd5caa57/report.json",
+          "sha256": "4011a44b1eedb3a1fc8197778d3ea1d218898fd13ba9003fbc0647eddfab2b3e",
+          "engine": "qwen-direct",
+          "tasks": [
+            "wrap"
+          ],
+          "rows": [
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7023
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 6966
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7414
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7333
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7432
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7432
+            },
+            {
+              "task": "wrap",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 7245
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/itsdangerous/base64/20261230-180847-76a7d9c6/report.json",
+          "sha256": "9ff867c0fa63bd70a5d40eadc00ce51306f7fdfcab789f1f5d658d9b49035934",
+          "engine": "qwen-direct",
+          "tasks": [
+            "base64"
+          ],
+          "rows": [
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 330
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 317
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 409
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 308
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 330
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 324
+            },
+            {
+              "task": "base64",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 330
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/itsdangerous/decode/20261230-181024-c0994af5/report.json",
+          "sha256": "a00411b6f611de8e890a987b9b9a84cc0e48142dc87379ae159acd80fd339e7d",
+          "engine": "qwen-direct",
+          "tasks": [
+            "decode"
+          ],
+          "rows": [
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1670
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1892
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1646
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1631
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1646
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1595
+            },
+            {
+              "task": "decode",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1571
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-direct/itsdangerous/text/20261230-180755-c5945ce5/report.json",
+          "sha256": "183a2cc263f45681e221098614920cb5b4cd64a64fda2087f1f4064730f54885",
+          "engine": "qwen-direct",
+          "tasks": [
+            "text"
+          ],
+          "rows": [
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 302
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 307
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 301
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 382
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 281
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 285
+            },
+            {
+              "task": "text",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 302
+            }
+          ]
+        },
+        {
+          "report": "studies/corrected-qwen-encode/20261230-183404-e4f6291b/report.json",
+          "sha256": "a85e2dfd8fc44075aabf21d02470baf08dfa80d3e2cdf4cdee201756ef223524",
+          "engine": "qwen-direct",
+          "tasks": [
+            "encode"
+          ],
+          "rows": [
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 245
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1868
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 338
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 248
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 254
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 338
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1808
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    },
+    "Qwen calibration": {
+      "stats": {
+        "minimal": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 7,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 1,
+            "neither": 1
+          },
+          "stops": {
+            "finish": 7,
+            "attempt_limit": 1
+          },
+          "median_tokens": 187.0
+        },
+        "reordered": {
+          "valid": 8,
+          "pass": 6,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 2,
+            "gain": 2,
+            "both_pass": 4
+          },
+          "verified": 8,
+          "verification_measured": 8,
+          "pass_and_verified": 6,
+          "verification_pairs": {
+            "both": 6,
+            "gain": 2
+          },
+          "stops": {
+            "finish": 8
+          },
+          "median_tokens": 197.0
+        },
+        "aa": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 200.5
+        },
+        "expanded": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 261.0
+        },
+        "baseline": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 200.5
+        },
+        "concise": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 185.5
+        },
+        "narrative": {
+          "valid": 8,
+          "pass": 4,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 4,
+            "both_pass": 4
+          },
+          "verified": 6,
+          "verification_measured": 8,
+          "pass_and_verified": 4,
+          "verification_pairs": {
+            "both": 6,
+            "neither": 2
+          },
+          "stops": {
+            "finish": 6,
+            "attempt_limit": 2
+          },
+          "median_tokens": 194.5
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/qwen-calibration/bounded_count/20261230-181323-590b5813/report.json",
+          "sha256": "068c32a2b6608c62a55877c48ed790b30e69d0914b3a05a5ca379c628a1194c9",
+          "engine": "qwen-direct",
+          "tasks": [
+            "bounded_count"
+          ],
+          "rows": [
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 187
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 256
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 183
+            },
+            {
+              "task": "bounded_count",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 256
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 198
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "concise",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 183
+            },
+            {
+              "task": "bounded_count",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 187
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-calibration/display_name/20261230-181417-dd27458a/report.json",
+          "sha256": "004cd5d8c18f61bfd4a1bf46cf234e1d0c74da9c8b44d9e68518c8f25cc6d5cb",
+          "engine": "qwen-direct",
+          "tasks": [
+            "display_name"
+          ],
+          "rows": [
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "concise",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1289
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1502
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "finish",
+              "tokens": 183
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1502
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1298
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "concise",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1322
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-calibration/in_window/20261230-181351-c3a0ec64/report.json",
+          "sha256": "923c8910effbc6fbb4499ef0a22a79dac18459631709da795fec63d286b5d14f",
+          "engine": "qwen-direct",
+          "tasks": [
+            "in_window"
+          ],
+          "rows": [
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 197
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 266
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 188
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "in_window",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 266
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 197
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 188
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 203
+            },
+            {
+              "task": "in_window",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 197
+            }
+          ]
+        },
+        {
+          "report": "studies/qwen-calibration/normalize_label/20261230-181244-911e5204/report.json",
+          "sha256": "7404eb990ef1d8cd84a00e033ac30ddcb360dae67c3e07dbf9f9ccad407884e2",
+          "engine": "qwen-direct",
+          "tasks": [
+            "normalize_label"
+          ],
+          "rows": [
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 181
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 186
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 250
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 177
+            },
+            {
+              "task": "normalize_label",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 181
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "narrative",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 186
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 181
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "expanded",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 250
+            },
+            {
+              "task": "normalize_label",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 192
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    },
+    "Qwen heldout display": {
+      "stats": {
+        "reordered": {
+          "valid": 5,
+          "pass": 5,
+          "errors": 0,
+          "pairs": {
+            "gain": 5
+          },
+          "verified": 5,
+          "verification_measured": 5,
+          "pass_and_verified": 5,
+          "verification_pairs": {
+            "gain": 5
+          },
+          "stops": {
+            "finish": 5
+          },
+          "median_tokens": 196
+        },
+        "aa": {
+          "valid": 5,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5
+          },
+          "verified": 0,
+          "verification_measured": 5,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "neither": 5
+          },
+          "stops": {
+            "attempt_limit": 5
+          },
+          "median_tokens": 1331
+        },
+        "baseline": {
+          "valid": 5,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "both_fail": 5
+          },
+          "verified": 0,
+          "verification_measured": 5,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "neither": 5
+          },
+          "stops": {
+            "attempt_limit": 5
+          },
+          "median_tokens": 1331
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/heldout-qwen-display/20261230-183537-5e56253a/report.json",
+          "sha256": "6ac49222fe8f968044528b5209f7c0c43bd9c199153dcfa5c462e9145190836b",
+          "engine": "qwen-direct",
+          "tasks": [
+            "display_name"
+          ],
+          "rows": [
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1349
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1325
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "baseline",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "reordered",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 200
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "aa",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1331
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    },
+    "Qwen heldout encode": {
+      "stats": {
+        "concise": {
+          "valid": 5,
+          "pass": 5,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 5
+          },
+          "verified": 5,
+          "verification_measured": 5,
+          "pass_and_verified": 5,
+          "verification_pairs": {
+            "both": 5
+          },
+          "stops": {
+            "finish": 5
+          },
+          "median_tokens": 227
+        },
+        "aa": {
+          "valid": 5,
+          "pass": 5,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 5
+          },
+          "verified": 5,
+          "verification_measured": 5,
+          "pass_and_verified": 5,
+          "verification_pairs": {
+            "both": 5
+          },
+          "stops": {
+            "finish": 5
+          },
+          "median_tokens": 252
+        },
+        "baseline": {
+          "valid": 5,
+          "pass": 5,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 5
+          },
+          "verified": 5,
+          "verification_measured": 5,
+          "pass_and_verified": 5,
+          "verification_pairs": {
+            "both": 5
+          },
+          "stops": {
+            "finish": 5
+          },
+          "median_tokens": 252
+        },
+        "minimal": {
+          "valid": 5,
+          "pass": 5,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 5
+          },
+          "verified": 5,
+          "verification_measured": 5,
+          "pass_and_verified": 5,
+          "verification_pairs": {
+            "both": 5
+          },
+          "stops": {
+            "finish": 5
+          },
+          "median_tokens": 235
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/heldout-qwen-encode/20261230-183744-a19300c5/report.json",
+          "sha256": "ca6068f29e40bc77f625a7f6ae5889b997f90f8304c56eabcd3b9aeae5600fb0",
+          "engine": "qwen-direct",
+          "tasks": [
+            "encode"
+          ],
+          "rows": [
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 0,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 1,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 2,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 2,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 2,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 2,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 3,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 3,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 3,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 3,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            },
+            {
+              "task": "encode",
+              "trial": 4,
+              "variant": "minimal",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 235
+            },
+            {
+              "task": "encode",
+              "trial": 4,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 4,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 252
+            },
+            {
+              "task": "encode",
+              "trial": 4,
+              "variant": "concise",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 227
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    },
+    "Qwen reversal": {
+      "stats": {
+        "baseline": {
+          "valid": 8,
+          "pass": 8,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 8
+          },
+          "verified": 8,
+          "verification_measured": 8,
+          "pass_and_verified": 8,
+          "verification_pairs": {
+            "both": 8
+          },
+          "stops": {
+            "finish": 8
+          },
+          "median_tokens": 196.0
+        },
+        "reverted": {
+          "valid": 8,
+          "pass": 0,
+          "errors": 0,
+          "pairs": {
+            "loss": 8
+          },
+          "verified": 0,
+          "verification_measured": 8,
+          "pass_and_verified": 0,
+          "verification_pairs": {
+            "loss": 8
+          },
+          "stops": {
+            "attempt_limit": 8
+          },
+          "median_tokens": 1316.0
+        },
+        "aa": {
+          "valid": 8,
+          "pass": 8,
+          "errors": 0,
+          "pairs": {
+            "both_pass": 8
+          },
+          "verified": 8,
+          "verification_measured": 8,
+          "pass_and_verified": 8,
+          "verification_pairs": {
+            "both": 8
+          },
+          "stops": {
+            "finish": 8
+          },
+          "median_tokens": 196.0
+        }
+      },
+      "reports": [
+        {
+          "report": "studies/display-reversal/20261230-184154-baebbbda/report.json",
+          "sha256": "da9747a592d82525c6d67d85cfb5599dfab277861a392673cb11e15ef503efde",
+          "engine": "qwen-direct",
+          "tasks": [
+            "display_name"
+          ],
+          "rows": [
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 0,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 1,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 2,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 3,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1322
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 4,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 5,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 5,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 5,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 6,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1328
+            },
+            {
+              "task": "display_name",
+              "trial": 6,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 6,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 7,
+              "variant": "reverted",
+              "pass": false,
+              "stop": "attempt_limit",
+              "tokens": 1316
+            },
+            {
+              "task": "display_name",
+              "trial": 7,
+              "variant": "aa",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            },
+            {
+              "task": "display_name",
+              "trial": 7,
+              "variant": "baseline",
+              "pass": true,
+              "stop": "finish",
+              "tokens": 196
+            }
+          ]
+        }
+      ],
+      "warnings": 0,
+      "verification_audit": []
+    }
+  }
+}

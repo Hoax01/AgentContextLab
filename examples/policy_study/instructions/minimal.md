@@ -1,0 +1,7 @@
+# Working rules
+- Change only the source file needed for the requested task. Preserve public signatures and unrelated files.
+- parse_quantity uses int on stripped text. Reject negative values with ValueError. Invalid integer text also raises ValueError.
+- merge_lines sums quantities for repeated SKUs in first appearance order. Empty input returns an empty list.
+- For nonnegative integer inputs, line_total_cents returns unit_cents times quantity minus discount_cents, floored at zero.
+- is_overdue is true only when the invoice is unpaid and due_day is strictly before today.
+- Run the public tests after the final source edit.

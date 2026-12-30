@@ -1,0 +1,42 @@
+{
+  "repo_root": "repo",
+  "files": [
+    "receiptflow/__init__.py", "receiptflow/parse.py", "receiptflow/ledger.py",
+    "receiptflow/invoices.py", "receiptflow/dates.py", "tests/test_public.py", "README.md"
+  ],
+  "writable": [
+    "receiptflow/parse.py", "receiptflow/ledger.py", "receiptflow/invoices.py", "receiptflow/dates.py"
+  ],
+  "baseline": "instructions/baseline.md",
+  "candidate": "instructions/baseline.md",
+  "tasks": [
+    {
+      "id": "quantity",
+      "target": "receiptflow/parse.py", "symbol": "parse_quantity",
+      "request": "Fix parse_quantity in receiptflow/parse.py according to repository policy.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "quantity", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "quantity", "hidden"]
+    },
+    {
+      "id": "duplicates",
+      "target": "receiptflow/ledger.py", "symbol": "merge_lines",
+      "request": "Fix merge_lines in receiptflow/ledger.py according to repository policy.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "duplicates", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "duplicates", "hidden"]
+    },
+    {
+      "id": "totals",
+      "target": "receiptflow/invoices.py", "symbol": "line_total_cents",
+      "request": "Fix line_total_cents in receiptflow/invoices.py according to repository policy.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "totals", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "totals", "hidden"]
+    },
+    {
+      "id": "overdue",
+      "target": "receiptflow/dates.py", "symbol": "is_overdue",
+      "request": "Fix is_overdue in receiptflow/dates.py according to repository policy.",
+      "check": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "overdue", "public"],
+      "grade": ["{python}", "-I", "-B", "{manifest}/checks.py", "{manifest}", "{workspace}", "overdue", "hidden"]
+    }
+  ]
+}
