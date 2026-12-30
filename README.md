@@ -2,6 +2,8 @@
 
 AgentContextLab compares coding-agent behavior before and after a change to root `AGENTS.md`. It runs locally with a GGUF model through llama.cpp. The goal is to find reproducible behavioral regressions and preserve the evidence needed to investigate them.
 
+The regression detector compares old and proposed instructions with an identical A/A control. See [DETECTOR.md](DETECTOR.md) for usage and [DETECTOR_RESULTS.md](DETECTOR_RESULTS.md) for validation results. The Codex option uses the configured CLI account.
+
 ## Fixed-policy study
 
 The primary study compares rewrites of the same intended policy against fixed acceptance checks. See [RESULTS.md](RESULTS.md) for the findings and [STUDY.md](STUDY.md) for the variants, controls, real-repository fixtures, commands and limitations. Earlier `policy` experiments deliberately changed the policy while retaining baseline checks. Their failures do not establish that a rewrite caused a regression.

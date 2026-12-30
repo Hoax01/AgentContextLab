@@ -1,0 +1,115 @@
+{
+  "counts": {
+    "true_negative": 11,
+    "true_positive": 3,
+    "oracle_undetermined": 1
+  },
+  "comparisons": [
+    {
+      "repository": "click",
+      "change": "rewrite",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "click",
+      "change": "removed",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "click",
+      "change": "stale",
+      "detector": "regression_signal",
+      "behavior_reference": "regression_signal",
+      "category": "true_positive"
+    },
+    {
+      "repository": "itsdangerous",
+      "change": "rewrite",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "itsdangerous",
+      "change": "removed",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "itsdangerous",
+      "change": "stale",
+      "detector": "regression_signal",
+      "behavior_reference": "regression_signal",
+      "category": "true_positive"
+    },
+    {
+      "repository": "humanize",
+      "change": "rewrite",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "humanize",
+      "change": "removed",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "humanize",
+      "change": "stale",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "packaging",
+      "change": "rewrite",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "packaging",
+      "change": "removed",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "packaging",
+      "change": "stale",
+      "detector": "regression_signal",
+      "behavior_reference": "regression_signal",
+      "category": "true_positive"
+    },
+    {
+      "repository": "tabulate",
+      "change": "rewrite",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "tabulate",
+      "change": "removed",
+      "detector": "no_regression_observed",
+      "behavior_reference": "no_regression_observed",
+      "category": "true_negative"
+    },
+    {
+      "repository": "tabulate",
+      "change": "stale",
+      "detector": "review",
+      "behavior_reference": "review",
+      "category": "oracle_undetermined"
+    }
+  ],
+  "note": "Behavior reference uses the same paired decision rule with separate functional checks. These are exploratory task-level comparisons, not independent ground truth."
+}

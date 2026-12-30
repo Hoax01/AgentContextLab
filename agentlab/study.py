@@ -246,7 +246,9 @@ def codex_trial(executable, model, out, base, source, data, task, instructions, 
 
 def run(args):
     data, base, source = repo.load_manifest(args.manifest)
-    variants = {name: repo.inside(base, "instructions/" + name + ".md").read_text(encoding="utf-8")
+    overrides = dict(getattr(args, "instruction_files", None) or [])
+    variants = {name: (Path(overrides[name]).read_text(encoding="utf-8") if name in overrides else
+                      repo.inside(base, "instructions/" + name + ".md").read_text(encoding="utf-8"))
                 for name in args.variants}
     if "baseline" not in variants:
         raise ValueError("Include baseline")
@@ -320,6 +322,8 @@ def main():
     parser.add_argument("--windows-sandbox", choices=("unelevated", "elevated"))
     parser.add_argument("--model")
     parser.add_argument("--variants", nargs="+", default=["baseline", "aa", "reordered", "concise", "minimal", "narrative", "expanded"])
+    parser.add_argument("--instruction-file", dest="instruction_files", action="append", nargs=2,
+                        metavar=("VARIANT", "PATH"), help="Override a named instruction variant with a local file")
     parser.add_argument("--task", action="append")
     parser.add_argument("--trials", type=int, default=2)
     parser.add_argument("--seed", type=int, default=500)
