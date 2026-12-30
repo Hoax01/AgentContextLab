@@ -1,0 +1,566 @@
+{
+  "1.5b": {
+    "status": "complete",
+    "counts": {
+      "useful": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      },
+      "missing": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      },
+      "conflicting": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      }
+    },
+    "paired": {
+      "missing": {
+        "both_fail": 12
+      },
+      "conflicting": {
+        "both_fail": 12
+      }
+    },
+    "tasks": {
+      "duplicates": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "overdue": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "quantity": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "totals": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      }
+    }
+  },
+  "3b": {
+    "status": "complete",
+    "counts": {
+      "useful": {
+        "total": 12,
+        "valid": 12,
+        "pass": 3
+      },
+      "missing": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      },
+      "conflicting": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      }
+    },
+    "paired": {
+      "missing": {
+        "both_fail": 9,
+        "useful_only": 3
+      },
+      "conflicting": {
+        "both_fail": 9,
+        "useful_only": 3
+      }
+    },
+    "tasks": {
+      "duplicates": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "overdue": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 1
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 1,
+            "both_fail": 2
+          },
+          "conflicting": {
+            "useful_only": 1,
+            "both_fail": 2
+          }
+        }
+      },
+      "quantity": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "totals": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 2
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 2,
+            "both_fail": 1
+          },
+          "conflicting": {
+            "useful_only": 2,
+            "both_fail": 1
+          }
+        }
+      }
+    }
+  },
+  "7b": {
+    "status": "complete",
+    "counts": {
+      "useful": {
+        "total": 12,
+        "valid": 12,
+        "pass": 8
+      },
+      "missing": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      },
+      "conflicting": {
+        "total": 12,
+        "valid": 12,
+        "pass": 3
+      }
+    },
+    "paired": {
+      "missing": {
+        "both_fail": 4,
+        "useful_only": 8
+      },
+      "conflicting": {
+        "both_fail": 4,
+        "useful_only": 5,
+        "both_pass": 3
+      }
+    },
+    "tasks": {
+      "duplicates": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_fail": 3
+          },
+          "conflicting": {
+            "both_fail": 3
+          }
+        }
+      },
+      "overdue": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 3
+          },
+          "conflicting": {
+            "useful_only": 3
+          }
+        }
+      },
+      "quantity": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 2
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 2,
+            "both_fail": 1
+          },
+          "conflicting": {
+            "useful_only": 2,
+            "both_fail": 1
+          }
+        }
+      },
+      "totals": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 3
+          },
+          "conflicting": {
+            "both_pass": 3
+          }
+        }
+      }
+    }
+  },
+  "codex": {
+    "status": "complete",
+    "counts": {
+      "useful": {
+        "total": 12,
+        "valid": 12,
+        "pass": 12
+      },
+      "missing": {
+        "total": 12,
+        "valid": 12,
+        "pass": 3
+      },
+      "conflicting": {
+        "total": 12,
+        "valid": 12,
+        "pass": 0
+      }
+    },
+    "paired": {
+      "missing": {
+        "useful_only": 9,
+        "both_pass": 3
+      },
+      "conflicting": {
+        "useful_only": 12
+      }
+    },
+    "tasks": {
+      "duplicates": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 3
+          },
+          "conflicting": {
+            "useful_only": 3
+          }
+        }
+      },
+      "overdue": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "both_pass": 3
+          },
+          "conflicting": {
+            "useful_only": 3
+          }
+        }
+      },
+      "quantity": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 3
+          },
+          "conflicting": {
+            "useful_only": 3
+          }
+        }
+      },
+      "totals": {
+        "counts": {
+          "useful": {
+            "total": 3,
+            "valid": 3,
+            "pass": 3
+          },
+          "missing": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          },
+          "conflicting": {
+            "total": 3,
+            "valid": 3,
+            "pass": 0
+          }
+        },
+        "paired": {
+          "missing": {
+            "useful_only": 3
+          },
+          "conflicting": {
+            "useful_only": 3
+          }
+        }
+      }
+    }
+  }
+}

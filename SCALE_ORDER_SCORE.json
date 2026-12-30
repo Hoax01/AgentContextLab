@@ -1,0 +1,87 @@
+{
+  "codex": {
+    "paired": {
+      "both_pass": 11,
+      "original_only": 1
+    },
+    "tasks": {
+      "duplicates": {
+        "both_pass": 2,
+        "original_only": 1
+      },
+      "overdue": {
+        "both_pass": 3
+      },
+      "quantity": {
+        "both_pass": 3
+      },
+      "totals": {
+        "both_pass": 3
+      }
+    }
+  },
+  "1.5b": {
+    "paired": {
+      "both_fail": 12
+    },
+    "tasks": {
+      "duplicates": {
+        "both_fail": 3
+      },
+      "overdue": {
+        "both_fail": 3
+      },
+      "quantity": {
+        "both_fail": 3
+      },
+      "totals": {
+        "both_fail": 3
+      }
+    }
+  },
+  "3b": {
+    "paired": {
+      "both_fail": 9,
+      "original_only": 1,
+      "both_pass": 2
+    },
+    "tasks": {
+      "duplicates": {
+        "both_fail": 3
+      },
+      "overdue": {
+        "original_only": 1,
+        "both_fail": 2
+      },
+      "quantity": {
+        "both_fail": 3
+      },
+      "totals": {
+        "both_pass": 2,
+        "both_fail": 1
+      }
+    }
+  },
+  "7b": {
+    "paired": {
+      "both_fail": 3,
+      "both_pass": 8,
+      "reordered_only": 1
+    },
+    "tasks": {
+      "duplicates": {
+        "both_fail": 3
+      },
+      "overdue": {
+        "both_pass": 3
+      },
+      "quantity": {
+        "both_pass": 2,
+        "reordered_only": 1
+      },
+      "totals": {
+        "both_pass": 3
+      }
+    }
+  }
+}
