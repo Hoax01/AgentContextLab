@@ -1,0 +1,83 @@
+{
+  "tokenizer": "o200k_base proxy",
+  "cases": {
+    "elicitation": {
+      "aa": {
+        "runs": 3,
+        "commands": 72,
+        "failed_commands": 29,
+        "visible_command_output_tokens": 96277,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "baseline": {
+        "runs": 3,
+        "commands": 78,
+        "failed_commands": 26,
+        "visible_command_output_tokens": 115657,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "compact": {
+        "runs": 3,
+        "commands": 80,
+        "failed_commands": 36,
+        "visible_command_output_tokens": 87839,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      }
+    },
+    "headers": {
+      "aa": {
+        "runs": 3,
+        "commands": 36,
+        "failed_commands": 19,
+        "visible_command_output_tokens": 46154,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "baseline": {
+        "runs": 3,
+        "commands": 49,
+        "failed_commands": 27,
+        "visible_command_output_tokens": 62095,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "compact": {
+        "runs": 3,
+        "commands": 42,
+        "failed_commands": 19,
+        "visible_command_output_tokens": 47059,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      }
+    },
+    "modern_http": {
+      "aa": {
+        "runs": 3,
+        "commands": 63,
+        "failed_commands": 29,
+        "visible_command_output_tokens": 89003,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "baseline": {
+        "runs": 3,
+        "commands": 63,
+        "failed_commands": 30,
+        "visible_command_output_tokens": 105373,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      },
+      "compact": {
+        "runs": 3,
+        "commands": 58,
+        "failed_commands": 27,
+        "visible_command_output_tokens": 74050,
+        "companion_mentions": 0,
+        "successful_companion_mentions": 0
+      }
+    }
+  }
+}

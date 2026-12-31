@@ -1,0 +1,23 @@
+{
+  "tokenizer": "tiktoken o200k_base proxy, not confirmed Codex tokenizer",
+  "repos": {
+    "openai": {
+      "original_tokens": 908,
+      "compact_tokens": 304,
+      "saved_tokens": 604,
+      "saved_fraction": 0.6651982378854625,
+      "original_chars": 4470,
+      "compact_chars": 1621
+    },
+    "sdk": {
+      "original_tokens": 2207,
+      "compact_tokens": 367,
+      "saved_tokens": 1840,
+      "saved_fraction": 0.8337109198006344,
+      "original_chars": 8680,
+      "compact_chars": 1709,
+      "inline_tokens": 521,
+      "inline_saved_fraction": 0.7639329406434073
+    }
+  }
+}

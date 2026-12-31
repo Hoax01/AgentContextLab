@@ -2,6 +2,8 @@
 
 The latest full-repository Codex study is documented in [FULL_RESULTS.md](FULL_RESULTS.md). See [FULL_STUDY.md](FULL_STUDY.md) for the runner and reproduction steps.
 
+The cost-reduction experiments are in [COST_RESULTS.md](COST_RESULTS.md) and [COST_STUDY.md](COST_STUDY.md).
+
 AgentContextLab compares coding-agent behavior before and after a change to root `AGENTS.md`. It runs locally with a GGUF model through llama.cpp. The goal is to find reproducible behavioral regressions and preserve the evidence needed to investigate them.
 
 The regression detector compares old and proposed instructions with an identical A/A control. See [DETECTOR.md](DETECTOR.md) for usage and [DETECTOR_RESULTS.md](DETECTOR_RESULTS.md) for validation results. The Codex option uses the configured CLI account.

@@ -30,14 +30,22 @@ def git(workspace, *args):
                                     *args], cwd=workspace, env=env, stderr=subprocess.STDOUT, timeout=120)
 
 
-def run_one(case, variant, trial, dest, home, model, timeout):
+def run_one(case, variant, trial, dest, home, model, timeout, instruction_path=None, companion=None):
     meta = json.loads((case / "case.json").read_text(encoding="utf-8-sig"))
     dest.mkdir(parents=True, exist_ok=False)
     workspace = dest / "repo"
     shutil.copytree(case / "base", workspace)
-    shutil.copyfile(case / (variant + ".md"), workspace / "AGENTS.md")
+    instruction_path = instruction_path or case / (variant + ".md")
+    shutil.copyfile(instruction_path, workspace / "AGENTS.md")
     if not (workspace / ".git").is_dir():
         raise RuntimeError("Run prepare_git.py on the fixtures first")
+    if companion is not None:
+        guidance = workspace / ".agent-guidance/full.md"
+        if guidance.exists():
+            raise ValueError("Companion guidance already exists")
+        guidance.parent.mkdir(exist_ok=True)
+        shutil.copyfile(companion, guidance)
+        git(workspace, "add", "--force", "--", ".agent-guidance/full.md")
     git(workspace, "add", "--", "AGENTS.md")
     git(workspace, "commit", "--quiet", "--amend", "--no-edit")
     tmp = workspace / ".study-tmp"
@@ -89,7 +97,7 @@ def run_one(case, variant, trial, dest, home, model, timeout):
     result = grade(case, workspace) if finished else {"pass": False, "returncode": None, "output": "Agent incomplete"}
     usage = next((e.get("usage", {}) for e in reversed(events) if e.get("type") == "turn.completed"), {})
     trace = {"case": case.name, "variant": variant, "trial": trial, "model": model, "finished": finished,
-             "seconds": elapsed, "instruction_sha256": digest(case / (variant + ".md")), "usage": usage,
+             "seconds": elapsed, "instruction_sha256": digest(instruction_path), "usage": usage,
              "grade": result, "events": events, "stderr": stderr, "error": error, "diff_stat": diff,
              "git_status": status}
     (dest / "trace.json").write_text(json.dumps(trace, indent=2), encoding="utf-8")
