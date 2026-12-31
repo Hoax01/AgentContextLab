@@ -10,3 +10,8 @@ reports/
 upstream/
 studies/
 models/
+
+build/
+dist/
+*.egg-info/
+results/

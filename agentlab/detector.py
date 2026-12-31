@@ -82,7 +82,7 @@ def write_result(report_path, destination, old, new, control, minimum):
     return result
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     compare = sub.add_parser("compare", help="Run a trusted task suite under old, new and A/A instructions")
@@ -106,7 +106,7 @@ def main():
     replay.add_argument("--control", default="aa")
     for p in (compare, replay):
         p.add_argument("--minimum-losses", type=int, default=2)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if args.minimum_losses < 2:
         parser.error("--minimum-losses must be at least 2")
     if args.command == "compare":

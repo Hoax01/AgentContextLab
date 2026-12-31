@@ -255,7 +255,7 @@ def run(args):
     tasks = [t for t in data["tasks"] if not args.task or t["id"] in args.task]
     if not tasks or (args.task and set(args.task) - {t["id"] for t in tasks}):
         raise ValueError("Unknown task")
-    if any("target" not in t or "symbol" not in t for t in tasks):
+    if args.engine == "qwen" and any("target" not in t or "symbol" not in t for t in tasks):
         raise ValueError("Study tasks need target and symbol")
     run_id = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:8]
     out = args.output.resolve() / run_id
@@ -274,7 +274,7 @@ def run(args):
               "harness_sha256": harness_fingerprint(), "tasks": tasks, "rows": []}
     write_json(out / "report.json", report)
     consecutive_errors = 0
-    with tempfile.TemporaryDirectory(dir=ROOT / "tmp") as home:
+    with tempfile.TemporaryDirectory() as home:
         if args.engine == "codex":
             auth = Path.home() / ".codex" / "auth.json"
             if not auth.is_file():

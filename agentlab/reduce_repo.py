@@ -6,7 +6,7 @@ import uuid
 
 from . import repo
 from .experiment import harness_fingerprint, model_info, model_identity, write_json
-from reduce import minimize
+from .reduction import minimize
 
 
 def failure_signature(record, workspace):

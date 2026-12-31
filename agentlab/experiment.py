@@ -11,14 +11,16 @@ import time
 import urllib.request
 import uuid
 from . import agent, fixtures
-from reduce import minimize
+from .reduction import minimize
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def harness_fingerprint():
     """Hash the code that defines the experiment and its grader."""
-    paths = sorted((ROOT / "agentlab").glob("*.py")) + [ROOT / "reduce.py"]
+    paths = sorted((ROOT / "agentlab").glob("*.py"))
+    if (ROOT / "reduce.py").is_file():
+        paths.append(ROOT / "reduce.py")
     return {str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in paths}
 
