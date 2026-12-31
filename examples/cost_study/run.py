@@ -23,21 +23,24 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def case_path(name):
+def case_path(name, fixtures=None):
+    if fixtures is not None:
+        return fixtures / name
     wave = "full-v1" if name in ("headers", "elicitation", "cancellation", "tagged_union") else "full-wave2"
     return ROOT / "studies" / wave / name
 
 
-def guide(name, variant, candidate=None):
+def guide(name, variant, candidate=None, fixtures=None):
     if variant == "compact":
         return candidate or GUIDES / (CASES[name] + ".md")
-    return case_path(name) / "baseline.md"
+    return case_path(name, fixtures) / "baseline.md"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--cases", nargs="+", choices=sorted(CASES), default=sorted(CASES))
+    parser.add_argument("--cases", nargs="+")
+    parser.add_argument("--fixtures", type=Path, help="Directory containing additional pinned cases")
     parser.add_argument("--trials", type=int, default=3)
     parser.add_argument("--model", default="gpt-6-luna")
     parser.add_argument("--candidate-guide", type=Path, help="Use one reviewed candidate guide for all selected cases")
@@ -45,6 +48,16 @@ def main():
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--trust-repo", action="store_true")
     args = parser.parse_args()
+    fixtures = args.fixtures.resolve() if args.fixtures else None
+    if fixtures:
+        if not args.candidate_guide:
+            parser.error("Additional fixtures require a fixed --candidate-guide")
+        available = sorted(p.name for p in fixtures.iterdir() if (p / "case.json").is_file())
+    else:
+        available = sorted(CASES)
+    args.cases = args.cases or available
+    if not args.cases or len(set(args.cases)) != len(args.cases) or not set(args.cases) <= set(available):
+        parser.error("Unknown or duplicate case")
     if not args.trust_repo or args.trials < 2:
         parser.error("Pass --trust-repo and use at least two trials")
     out = args.output.resolve()
@@ -53,7 +66,7 @@ def main():
         parser.error("Candidate guide does not exist")
     out.mkdir(parents=True, exist_ok=args.resume)
     config = {"cases": sorted(args.cases), "trials": args.trials, "model": args.model,
-              "guides": {n: {v: sha(guide(n, v, candidate)) for v in VARIANTS} for n in args.cases}}
+              "guides": {n: {v: sha(guide(n, v, candidate, fixtures)) for v in VARIANTS} for n in args.cases}}
     config_path = out / "config.json"
     if config_path.exists():
         if not args.resume or json.loads(config_path.read_text(encoding="utf-8")) != config:
@@ -74,9 +87,9 @@ def main():
                 continue
             if dest.exists():
                 raise SystemExit("Inspect incomplete directory before retrying: " + str(dest))
-            case = case_path(name)
+            case = case_path(name, fixtures)
             row = run_one(case, variant, trial, dest, home, args.model, args.timeout,
-                          instruction_path=guide(name, variant, candidate), companion=case / "baseline.md")
+                          instruction_path=guide(name, variant, candidate, fixtures), companion=case / "baseline.md")
             print(name, trial, variant, "finished=" + str(row["finished"]), "pass=" + str(row["pass"]), flush=True)
 
 
